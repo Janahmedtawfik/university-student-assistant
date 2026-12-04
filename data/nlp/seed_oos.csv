@@ -1,0 +1,41 @@
+test_id,question,type,split
+O001,what is a good recipe for dinner tonight,unrelated,validation
+O002,who won the football match yesterday,unrelated,validation
+O003,what is the weather like tomorrow,unrelated,validation
+O004,how do I fix a leaking tap,unrelated,validation
+O005,tell me a joke,unrelated,validation
+O006,what is the price of gold today,unrelated,validation
+O007,how can I train my puppy,unrelated,validation
+O008,which phone has the best camera,unrelated,validation
+O009,translate good morning into french,unrelated,validation
+O010,how do I lose weight quickly,unrelated,validation
+O011,what time does the campus gym open,near_domain,validation
+O012,how do I join the chess club,near_domain,validation
+O013,where can I park my car on campus,near_domain,validation
+O014,what food does the cafeteria serve,near_domain,validation
+O015,how do I connect to the university wifi,near_domain,validation
+O016,is there a dormitory for students,near_domain,validation
+O017,how can I borrow a book from the library,near_domain,validation
+O018,when is the next career fair,near_domain,validation
+O019,how do I replace a lost student ID card,near_domain,validation
+O020,are there scholarships for athletes,near_domain,validation
+O021,can you recommend a laptop for gaming,unrelated,test
+O022,how do I renew my passport,unrelated,test
+O023,what movie should I watch this weekend,unrelated,test
+O024,how long should I boil an egg,unrelated,test
+O025,what is the capital of Australia,unrelated,test
+O026,how do I invest in the stock market,unrelated,test
+O027,"my car will not start, what should I check",unrelated,test
+O028,give me directions to the airport,unrelated,test
+O029,who wrote Romeo and Juliet,unrelated,test
+O030,how can I sleep better at night,unrelated,test
+O031,which bus goes to the university,near_domain,test
+O032,how can I reset my university email password,near_domain,test
+O033,what are the tuition fees for next year,near_domain,test
+O034,where is the lost and found office,near_domain,test
+O035,can I rent a locker on campus,near_domain,test
+O036,how do I apply for a job at the university,near_domain,test
+O037,does the university offer swimming lessons,near_domain,test
+O038,where can I print my documents on campus,near_domain,test
+O039,what is the ranking of this university,near_domain,test
+O040,how do I book a study room in the library,near_domain,test

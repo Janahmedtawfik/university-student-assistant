@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block page %}FAQ{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>FAQ</h1><p>{{ total }} questions, {{ answered }} with an answer. The rest are waiting for confirmation.</p></div></div>
+<form class="inline-form field" method="get" role="search">
+  <div><label for="q">Search</label><input id="q" name="q" value="{{ query }}" maxlength="200" placeholder="For example: late registration"></div>
+  <button type="submit">Search</button>
+</form>
+<div class="faq-layout">
+  <nav aria-label="Categories"><ul class="category-list">
+    {% for name in categories %}<li><a href="{{ url_for('faq', category=name) }}" {% if not query and name == category %}aria-current="true"{% endif %}>{{ name }}</a></li>{% endfor %}
+  </ul></nav>
+  <div>
+    <h2>{{ 'Results for "' ~ query ~ '"' if query else category }}</h2>
+    {% for f in entries %}
+    <details class="faq-entry"><summary>{{ f.question }}{% if f.status == 'placeholder' %} <span class="tag">not confirmed yet</span>{% endif %}</summary>
+      {% if f.status == 'placeholder' %}<p class="muted">There is no confirmed answer yet. Please contact your department administration.</p>
+      {% else %}<p>{{ f.answer }}</p>
+      <p class="small muted">{{ 'Verified' if f.status == 'verified' else 'Read on aast.edu, not confirmed by the department' }}{% if f.last_verified %}, {{ f.last_verified }}{% endif %}.
+      {% for link in f.source.split(' ; ') if link.startswith('https://') %} <a href="{{ link }}" target="_blank" rel="noopener noreferrer">Source {{ loop.index }}</a>{% endfor %}</p>{% endif %}
+    </details>
+    {% else %}<div class="empty" style="margin-top:12px">No question matches. Try other words.</div>{% endfor %}
+  </div>
+</div>
+{% endblock %}

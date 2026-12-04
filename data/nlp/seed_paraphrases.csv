@@ -1,0 +1,91 @@
+test_id,faq_id,question,author,split
+P001,1,what are the steps to sign up for classes this term,sample,validation
+P002,1,I'm new here - how can I enrol in my subjects?,sample,validation
+P003,1,where do i go to pick my courses for the semester,sample,validation
+P004,3,how many credits am I allowed to take per term,sample,validation
+P005,3,is there a limit on the course load,sample,validation
+P006,3,whats the most hours i can enroll in,sample,validation
+P007,5,"I forgot to register in time, is it still possible?",sample,validation
+P008,5,can i still sign up after registration closed,sample,validation
+P009,5,is late enrolment allowed,sample,validation
+P010,9,"I didn't attend my final, what now?",sample,validation
+P011,9,what if i was absent from the final examination,sample,validation
+P012,9,consequences of skipping a final exam,sample,validation
+P013,10,how do I request a makeup test,sample,validation
+P014,10,"I was sick during the exam, can I sit it again?",sample,validation
+P015,10,steps to get a replacement exam,sample,validation
+P016,13,can i use a calculator in the test,sample,validation
+P017,13,are we permitted to bring calculators,sample,validation
+P018,13,is a scientific calculator ok in the exam,sample,validation
+P019,17,where do I hand in a doctor's note,sample,validation
+P020,17,"I was ill and missed lectures, how do I excuse it",sample,validation
+P021,17,how to send a sick note for my absences,sample,validation
+P022,21,what mark do I need to pass a subject,sample,validation
+P023,21,lowest score that is not a fail,sample,validation
+P024,21,passing grade for courses?,sample,validation
+P025,24,"I think my final grade is wrong, how can I contest it",sample,validation
+P026,24,how do i ask for my marks to be rechecked,sample,validation
+P027,24,process to challenge a grade,sample,validation
+P028,27,how do I set up an appointment with my adviser,sample,validation
+P029,27,"I want to meet my academic advisor, how?",sample,validation
+P030,27,scheduling time with the advisor,sample,validation
+P031,32,where are course prereqs listed,sample,validation
+P032,32,how do I know what I must pass before taking a class,sample,validation
+P033,32,list of required previous courses,sample,validation
+P034,37,last day to add or drop classes,sample,validation
+P035,37,until when can I change my courses,sample,validation
+P036,37,when does the add-drop period end,sample,validation
+P037,39,does a W hurt my grade point average,sample,validation
+P038,39,if I withdraw will my gpa go down,sample,validation
+P039,39,effect of course withdrawal on GPA,sample,validation
+P040,44,what's the process for applying to graduate,sample,validation
+P041,44,how can I request my graduation,sample,validation
+P042,44,"I finished my courses, how do I apply to graduate?",sample,validation
+P043,48,can I take a semester off,sample,validation
+P044,48,how to freeze my studies for one term,sample,validation
+P045,48,is it possible to defer a semester,sample,validation
+P046,2,when can we start enrolling,sample,test
+P047,2,what date does sign up for classes begin,sample,test
+P048,2,registration opening time?,sample,test
+P049,4,"the class I want has no seats left, what can I do",sample,test
+P050,4,the section is closed because it's full,sample,test
+P051,4,how to get into a full course,sample,test
+P052,8,when and where are the final exams announced,sample,test
+P053,8,I need the timetable for my finals,sample,test
+P054,8,where is the exams schedule posted,sample,test
+P055,11,I have two finals at the same hour,sample,test
+P056,11,"my exams overlap, what should I do",sample,test
+P057,11,what if there is a clash between exam times,sample,test
+P058,15,how many lectures can I miss before it becomes a problem,sample,test
+P059,15,is there a required attendance percentage?,sample,test
+P060,15,do I have to show up to most classes to pass,sample,test
+P061,19,where can I see how many times I was absent,sample,test
+P062,19,how do I view my attendance,sample,test
+P063,19,can I look up my absences online,sample,test
+P064,20,how do they compute the grade point average,sample,test
+P065,20,explain how GPA works,sample,test
+P066,20,what formula is used for my gpa,sample,test
+P067,23,can i retake a class to get a better mark,sample,test
+P068,23,is repeating a subject allowed to raise my score,sample,test
+P069,23,"I got a D, may I take the course again?",sample,test
+P070,26,who is my adviser,sample,test
+P071,26,where can I learn which professor advises me,sample,test
+P072,26,how to know my assigned academic advisor,sample,test
+P073,31,can I skip the prerequisite and take the advanced course,sample,test
+P074,31,"I haven't passed the pre-requisite, may I still enroll",sample,test
+P075,31,is it possible to bypass a prerequisite,sample,test
+P076,36,how can I remove a class from my schedule or add another,sample,test
+P077,36,steps for adding and dropping subjects,sample,test
+P078,36,I want to swap one course for another during add/drop,sample,test
+P079,38,"it's past add drop, how do I quit a course",sample,test
+P080,38,procedure for late course withdrawal,sample,test
+P081,38,I want to withdraw from one class in the middle of the term,sample,test
+P082,41,total credits needed to finish my degree,sample,test
+P083,41,how many hours must I complete to get my diploma,sample,test
+P084,41,what is the credit requirement for graduating,sample,test
+P085,46,what is the punishment for cheating,sample,test
+P086,46,what if someone cheats on a test,sample,test
+P087,46,penalties for academic dishonesty during exams,sample,test
+P088,49,I want to move to a different department,sample,test
+P089,49,how can I switch my major to another department,sample,test
+P090,49,what is needed for a departmental transfer,sample,test

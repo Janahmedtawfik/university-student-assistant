@@ -1,0 +1,62 @@
+test_id,question,type,split
+O001,what is a good recipe for dinner tonight,unrelated,validation
+O002,who won the football match yesterday,unrelated,validation
+O003,what is the weather like tomorrow,unrelated,validation
+O004,how do I fix a leaking tap,unrelated,validation
+O005,tell me a joke,unrelated,validation
+O006,what is the price of gold today,unrelated,validation
+O007,how can I train my puppy,unrelated,validation
+O008,which phone has the best camera,unrelated,validation
+O009,translate good morning into french,unrelated,validation
+O010,how do I lose weight quickly,unrelated,validation
+O011,where can I park my car on campus,near_domain,validation
+O012,how do I connect to the university wifi,near_domain,validation
+O013,when is the next career fair,near_domain,validation
+O014,can you recommend a laptop for gaming,unrelated,test
+O015,how do I renew my passport,unrelated,test
+O016,what movie should I watch this weekend,unrelated,test
+O017,how long should I boil an egg,unrelated,test
+O018,what is the capital of Australia,unrelated,test
+O019,how do I invest in the stock market,unrelated,test
+O020,"my car will not start, what should I check",unrelated,test
+O021,give me directions to the airport,unrelated,test
+O022,who wrote Romeo and Juliet,unrelated,test
+O023,how can I sleep better at night,unrelated,test
+O024,where is the lost and found office,near_domain,test
+O025,can I rent a locker on campus,near_domain,test
+O026,how do I apply for a job at the university,near_domain,test
+O027,does the university offer swimming lessons,near_domain,test
+O028,what is the ranking of this university,near_domain,test
+O029,how do I book a study room in the library,near_domain,test
+O030,what happens if I miss my flight,unrelated,validation
+O031,how do I register a new car,unrelated,validation
+O032,can I withdraw cash without my bank card,unrelated,validation
+O033,how do I appeal a parking fine from the traffic police,unrelated,validation
+O034,what is the deadline for filing income tax,unrelated,validation
+O035,how many calories are in a plate of koshary,unrelated,validation
+O036,"my netflix subscription is on hold, why",unrelated,validation
+O037,how do I add or drop an item from my online shopping order,unrelated,validation
+O038,what grade of engine oil should I use,unrelated,validation
+O039,how can I postpone my hotel booking,unrelated,test
+O040,what is the minimum age to get a driving licence,unrelated,test
+O041,how is compound interest calculated,unrelated,test
+O042,"I arrived late to the cinema, can I get a refund",unrelated,test
+O043,how do I transfer money to another account,unrelated,test
+O044,what is the best project management app for my startup,unrelated,test
+O045,can I use a calculator to work out my mortgage,unrelated,test
+O046,how do I graduate from beginner to advanced yoga,unrelated,test
+O047,what is today's special in the campus canteen,near_domain,validation
+O048,is there a prayer room in the university building,near_domain,validation
+O049,which lecturer teaches the best class,near_domain,validation
+O050,can you write my database assignment for me,near_domain,validation
+O051,how do I volunteer at the open day,near_domain,validation
+O052,what are the admission requirements for the medical college,near_domain,validation
+O053,is the university open to visitors on weekends,near_domain,validation
+O054,can I bring my pet to campus,near_domain,validation
+O055,how do I report a broken projector in a lecture hall,near_domain,validation
+O056,what is the salary of a teaching assistant here,near_domain,test
+O057,does the college offer a masters in marine biology,near_domain,test
+O058,how do I order a university hoodie,near_domain,test
+O059,who founded the academy student newspaper,near_domain,test
+O060,can my parents attend a lecture with me,near_domain,test
+O061,what laptop does the computer science department sell,near_domain,test

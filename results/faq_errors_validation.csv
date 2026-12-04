@@ -1,0 +1,41 @@
+test_id,question,faq_id,split,kind,best_id,best_question,best_score,has_answer,top1,top3,error,unknown_words
+P001,what are the steps to sign up for classes this term,1,validation,faq_agent,53,How do I register for summer semester courses at Smart Village?,0.16129379980545855,False,False,True,rejected and ranked wrong,step
+P003,where do i go to pick my courses for the semester,1,validation,faq_agent,135,How long is a regular semester and the summer semester?,0.21465226088899453,True,False,True,rejected and ranked wrong,go
+P004,how many credits am I allowed to take per term,3,validation,faq_agent,41,How many credit hours do I need to graduate?,0.24659843389030361,True,False,False,wrong answer,
+P006,whats the most hours i can enroll in,3,validation,faq_agent,169,How do I get a proof of enrollment letter?,0.2849380156166629,False,False,False,wrong answer,
+P007,"I forgot to register in time, is it still possible?",5,validation,faq_agent,75,How long after taking a course can I still repeat it for improvement?,0.1884776342914885,True,False,False,rejected and ranked wrong,possibl
+P019,where do I hand in a doctor's note,17,validation,faq_agent,67,Will a doctor's note from a private clinic be accepted?,0.2999475414504171,True,False,True,wrong answer,hand
+P022,what mark do I need to pass a subject,21,validation,faq_agent,154,Do I need to pass Project I before taking Project II?,0.28649435432417464,True,False,True,wrong answer,
+P023,lowest score that is not a fail,21,validation,faq_agent,74,What happens if I fail a repeated course a second time?,0.26321477061415105,True,False,True,wrong answer,lowest
+P027,process to challenge a grade,24,validation,faq_agent,70,What are the letter grades and their grade points for Computing students?,0.11285836013581246,True,False,True,rejected and ranked wrong,process challeng
+P028,how do I set up an appointment with my adviser,27,validation,faq_agent,97,What does an academic advisor do?,0.39832341025862916,True,False,True,wrong answer,set
+P030,scheduling time with the advisor,27,validation,faq_agent,97,What does an academic advisor do?,0.43182553193690737,True,False,False,wrong answer,
+P032,how do I know what I must pass before taking a class,32,validation,faq_agent,21,What is the minimum passing grade for a course?,0.21469528604642732,True,False,False,rejected and ranked wrong,know
+P035,until when can I change my courses,37,validation,faq_agent,36,How do I add or drop a course?,0.41845657219858523,True,False,True,wrong answer,
+P037,does a W hurt my grade point average,39,validation,faq_agent,20,How is my GPA calculated?,0.22125572202962857,True,False,False,rejected and ranked wrong,hurt
+P041,how can I request my graduation,44,validation,faq_agent,174,How are requested graduate certificates delivered?,0.33144470127793496,True,False,True,wrong answer,
+P091,wat do i need to take with me into the exam room,12,validation,faq_agent,64,Where are exam halls and seat numbers announced?,0.24214663450124174,False,False,True,wrong answer,wat
+P095,Does my adviser have to sign off on my courses before I enrol?,29,validation,faq_agent,1,How do I register for courses at the start of a semester?,0.534081307821708,True,False,False,wrong answer,
+P099,where do i send a formal grievance,50,validation,faq_agent,50,How can I submit an official complaint?,0.1102012336719398,True,True,True,rejected although ranked first,send formal
+P104,"if i drop one class i'll only have 6 hours, is that ok",54,validation,faq_agent,54,Can I drop a course if it takes me below the minimum load?,0.1952193903711245,True,True,True,rejected although ranked first,6 ok
+P108,how many marks is the final worth compared to coursework,57,validation,faq_agent,57,How is the final course mark divided between coursework and the final exam?,0.21144944456201453,True,True,True,rejected although ranked first,worth compar
+P110,Could you tell me the distribution of the 100 marks across the semester assessments?,57,validation,faq_agent,57,How is the final course mark divided between coursework and the final exam?,0.13689217130687523,True,True,True,rejected although ranked first,could tell 100 across
+P113,am i allowed to look at my corrected final paper,59,validation,faq_agent,59,Can I see my exam papers after they are marked?,0.17822544216877506,True,True,True,rejected although ranked first,look
+P117,what if my friend takes the exam in my place,61,validation,faq_agent,10,How can I apply for a make-up exam?,0.16343198870330947,True,False,False,rejected and ranked wrong,friend place
+P136,"i retook a subject and failed it again, now what",74,validation,faq_agent,74,What happens if I fail a repeated course a second time?,0.18009465231933944,True,True,True,rejected although ranked first,retook
+P145,how many terms in a row can i be on probation,81,validation,faq_agent,85,Can probation students repeat more than five courses for improvement?,0.22729336876684705,True,False,True,rejected and ranked wrong,row
+P151,"i've been studying for a very long time, is there a cut off",87,validation,faq_agent,93,How long does it take to receive my graduation certificate?,0.18709381472333853,False,False,True,rejected and ranked wrong,cut
+P154,"i already graduated, can i retake courses to raise my gpa",89,validation,faq_agent,23,Can I repeat a course to improve my grade?,0.38822516119660505,True,False,True,wrong answer,alreadi
+P159,what must i finish to take project 1,94,validation,faq_agent,154,Do I need to pass Project I before taking Project II?,0.3652512206067489,True,False,False,wrong answer,1
+P162,"i feel sick at uni, is there a doctor",100,validation,faq_agent,17,How do I submit a medical excuse for missing class?,0.1284503150780115,True,False,False,rejected and ranked wrong,feel uni
+P169,is there an induction day for freshers,105,validation,faq_agent,105,Is there an orientation program for new students?,0.12084971716161506,True,True,True,rejected although ranked first,fresher
+P171,"i think my punishment is too harsh, can i challenge it",115,validation,faq_agent,115,Can I appeal a disciplinary penalty?,0.0768704139224219,True,True,True,rejected although ranked first,think harsh challeng
+P173,what does one credit hr mean,122,validation,faq_agent,122,What is a credit hour?,0.1473031011747513,True,True,True,rejected although ranked first,hr
+P176,summer term max subjects,124,validation,faq_agent,53,How do I register for summer semester courses at Smart Village?,0.3784326875003831,False,False,True,wrong answer,
+P181,"i want to quit the university completely, what is the procedure",130,validation,faq_agent,130,How do I leave the Academy and get a clearance letter?,0.18538749949114774,True,True,True,rejected although ranked first,want complet procedur
+P190,will the college help me get a summer internship,147,validation,faq_agent,151,How do I get my summer training approved?,0.3029911557548088,False,False,False,wrong answer,colleg
+P194,who adds the grad project to my schedule,155,validation,faq_agent,45,What are the requirements for the graduation project?,0.2407839199534001,True,False,False,wrong answer,grad
+P198,paying tution at the bank,160,validation,faq_agent,159,When do I have to pay tuition fees?,0.4063821607240908,True,False,True,wrong answer,bank
+P200,"my family cant afford the fees, is there any help",162,validation,faq_agent,161,How are tuition fees determined?,0.12499982308744224,True,False,False,rejected and ranked wrong,famili cant afford
+P202,can i study one semester abroad and count the hours,165,validation,faq_agent,3,What is the maximum number of credit hours I can register in one semester?,0.2919770186369861,True,False,True,wrong answer,
+O037,how do I add or drop an item from my online shopping order,,validation,unrelated,37,What is the deadline for adding and dropping courses?,0.31803717827631256,True,False,False,accepted out-of-scope,item shop

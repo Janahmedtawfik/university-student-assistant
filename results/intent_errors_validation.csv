@@ -1,0 +1,5 @@
+text,action,split,predicted,score
+where do I excel,best_courses,validation,general_faq,0.42176885205569503
+how much more do i need to finish my degree,credits_remaining,validation,program_progress,0.3978762366683706
+where do I see the prerequisites of courses in general,general_faq,validation,course_prerequisites,0.37866796032554173
+my semester gpa for last fall,semester_gpa,validation,previous_semester_gpa,0.5075209923197282

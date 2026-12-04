@@ -1,0 +1,235 @@
+text,action,split
+how is GPA calculated?,general_faq,validation
+what's the minimum attendance for a course,general_faq,validation
+how do i drop a subject,general_faq,validation
+can i repeat a course to raise my grade,general_faq,validation
+what gpa puts a student on probation,general_faq,validation
+where do I see the prerequisites of courses in general,general_faq,validation
+how are final exam marks distributed,general_faq,validation
+when does registration usually open,general_faq,validation
+what does a W grade mean,general_faq,validation
+hw do i apeal a grade,general_faq,validation
+How is the semester average worked out?,general_faq,test
+what are the rules for late registration,general_faq,test
+how many credit hours are needed to graduate,general_faq,test
+what happens if someone cheats in an exam,general_faq,test
+who is eligible for the graduation project,general_faq,test
+how can students pay tuition,general_faq,test
+"i could not make it to my final, what are the rules",general_faq,test
+can a student on probation take 15 hours,general_faq,test
+explain the withdrawal policy,general_faq,test
+is there a libary on campus,general_faq,test
+What is my GPA?,current_gpa,validation
+show me my gpa,current_gpa,validation
+whats my cgpa right now,current_gpa,validation
+can you tell me my current grade point average,current_gpa,test
+my gpa pls,current_gpa,test
+"what do I currently stand at, GPA wise?",current_gpa,test
+what GPA did I get in Fall 2025,semester_gpa,validation
+show my gpa for spring 2025,semester_gpa,validation
+my semester gpa for last fall,semester_gpa,validation
+How did I score GPA-wise in the Spring 2026 term?,semester_gpa,test
+what was my GPA in fall 2024,semester_gpa,test
+give me the term gpa for my summer 2025 semester,semester_gpa,test
+what was my gpa last semester,previous_semester_gpa,validation
+my previous term gpa,previous_semester_gpa,validation
+"and the semester before this one, what was my GPA?",previous_semester_gpa,validation
+how much did i get last term,previous_semester_gpa,test
+GPA from my most recent finished semester please,previous_semester_gpa,test
+what about my last semster gpa,previous_semester_gpa,test
+show my GPA history,gpa_history,validation
+list my gpa for every semester,gpa_history,validation
+I want to see all my past GPAs,gpa_history,validation
+give me a semester by semester breakdown of my gpa,gpa_history,test
+"how has my GPA looked since I enrolled, all terms",gpa_history,test
+my gpa histroy,gpa_history,test
+did my GPA go up or down,gpa_change,validation
+how much did my gpa change since last semester,gpa_change,validation
+has my average improved compared to the term before?,gpa_change,validation
+what's the difference between my last two semester gpas,gpa_change,test
+is my gpa lower than before,gpa_change,test
+by how many points did my GPA move,gpa_change,test
+which was my best semester,best_semester,validation
+when did I get my highest GPA,best_semester,validation
+my strongest term so far?,best_semester,validation
+in what semester did I perform the best,best_semester,test
+show me the term where my gpa peaked,best_semester,test
+whats my top semster,best_semester,test
+which was my worst semester,worst_semester,validation
+when was my gpa the lowest,worst_semester,validation
+my weakest term?,worst_semester,validation
+in which semester did I do the worst,worst_semester,test
+show the term where my GPA bottomed out,worst_semester,test
+and what about the worst one?,worst_semester,test
+how many credit hours do I have left,credits_remaining,validation
+what are my remaining credits,credits_remaining,validation
+how much more do i need to finish my degree,credits_remaining,validation
+hours I still have to complete before I graduate?,credits_remaining,test
+how many credits am I missing,credits_remaining,test
+remaning hours for me,credits_remaining,test
+how many credit hours have I completed,credits_completed,validation
+how many credits did I earn so far,credits_completed,validation
+my passed hours?,credits_completed,validation
+total hours I've finished up to now,credits_completed,test
+what is the number of credits I have achieved,credits_completed,test
+how many hrs have i done,credits_completed,test
+how far am I in my program,program_progress,validation
+what percentage of my degree have I finished,program_progress,validation
+show my progress towards graduation,program_progress,validation
+am I halfway through my studies yet,program_progress,test
+how close am I to graduating,program_progress,test
+my degre progress,program_progress,test
+which courses have I completed,completed_courses,validation
+list the subjects I already passed,completed_courses,validation
+show my finished classes,completed_courses,validation
+what courses did I take before,completed_courses,test
+give me everything I've passed so far,completed_courses,test
+my complted courses,completed_courses,test
+what courses am I taking now,current_courses,validation
+show my current subjects,current_courses,validation
+which classes am I registered in this semester,current_courses,validation
+what am I studying this term,current_courses,test
+list my ongoing courses,current_courses,test
+my curent courses pls,current_courses,test
+am I on academic probation,academic_status,validation
+what is my academic status,academic_status,validation
+am I in good standing?,academic_status,validation
+is my record okay or have I been put on warning,academic_status,test
+do I have probation,academic_status,test
+whats my standing rn,academic_status,test
+show my profile,profile,validation
+what is my registration number,profile,validation
+which major am I enrolled in according to my record,profile,validation
+display my student information,profile,test
+what email do you have for me,profile,test
+my details pls,profile,test
+which courses am I weak in,weak_courses,validation
+what are my lowest grades,weak_courses,validation
+show the subjects where I struggled most,weak_courses,validation
+where did I perform poorly,weak_courses,test
+which of my classes pulled me down,weak_courses,test
+my worst corses,weak_courses,test
+what are my best courses,best_courses,validation
+which subjects did I get the highest grades in,best_courses,validation
+where do I excel,best_courses,validation
+show my top performing classes,best_courses,test
+in what courses did I do really well,best_courses,test
+my strongest subjects?,best_courses,test
+am I improving over time,performance_trend,validation
+what is the trend in my academic performance,performance_trend,validation
+is my performance getting better or worse,performance_trend,validation
+analyse how I've been doing across the semesters,performance_trend,test
+are my results heading up lately,performance_trend,test
+my perfomance trend,performance_trend,test
+what will my GPA be if I get an A in all my current courses,what_if,validation
+if I score B+ in Operating Systems what happens to my gpa,what_if,validation
+"suppose i fail one class this term, what would my cgpa become",what_if,validation
+"what if I get 3.5 this semester, what is my new cumulative GPA",what_if,test
+calculate my gpa assuming A- in everything,what_if,test
+and if I got a C instead?,what_if,test
+what do I need this semester to reach a 3.0 GPA,target_gpa,validation
+"how can my cgpa become 3.2, what term gpa is required",target_gpa,validation
+can I still get to 3.5 by graduation,target_gpa,validation
+what grades must I get to raise my GPA to 2.5,target_gpa,test
+required semester average for me to hit 2.8,target_gpa,test
+"i want a 3.3 overall, what do i have to score",target_gpa,test
+tell me about the Operating Systems course,course_details,validation
+what is CCS2401 about,course_details,validation
+how many credit hours is Database Systems,course_details,validation
+give me the description of Computer Graphics,course_details,test
+which department offers CCS3601,course_details,test
+info on web programing course,course_details,test
+what are the prerequisites for Operating Systems,course_prerequisites,validation
+what do I need before taking CCS3601,course_prerequisites,validation
+prereqs of Computer Graphics?,course_prerequisites,validation
+which course must be passed before Advanced Statistics,course_prerequisites,test
+and what are its prerequisites?,course_prerequisites,test
+prerequisit for Data Structures,course_prerequisites,test
+show all my deadlines,deadlines_all,validation
+list everything I have due,deadlines_all,validation
+what deadlines do I have,deadlines_all,validation
+give me my full list of upcoming due dates,deadlines_all,test
+all my dedlines,deadlines_all,test
+what's on my to-submit list,deadlines_all,test
+what is due today,deadlines_today,validation
+do I have any deadlines today,deadlines_today,validation
+anything I must hand in today?,deadlines_today,validation
+today's due items,deadlines_today,test
+is something of mine expiring tonight,deadlines_today,test
+whats due 2day,deadlines_today,test
+what is due tomorrow,deadlines_tomorrow,validation
+any deadlines for me tomorrow,deadlines_tomorrow,validation
+and tomorrow?,deadlines_tomorrow,validation
+do I have to submit anything by tomorrow's date,deadlines_tomorrow,test
+tomorow deadlines,deadlines_tomorrow,test
+"what's waiting for me the next day, tomorrow",deadlines_tomorrow,test
+what is due this week,deadlines_week,validation
+my deadlines for the week,deadlines_week,validation
+anything due in the next seven days,deadlines_week,validation
+what do I have to finish before the week ends,deadlines_week,test
+deadlines this wek,deadlines_week,test
+what about this week?,deadlines_week,test
+what is due this month,deadlines_month,validation
+show my deadlines for the month,deadlines_month,validation
+anything coming up before the month ends,deadlines_month,validation
+monthly due dates for me,deadlines_month,test
+what do I need to submit in the next 30 days,deadlines_month,test
+deadlines this mnth,deadlines_month,test
+do I have overdue tasks,deadlines_overdue,validation
+what deadlines did I miss,deadlines_overdue,validation
+show my late submissions,deadlines_overdue,validation
+is anything past its due date,deadlines_overdue,test
+which of my items are overdue,deadlines_overdue,test
+did i forget to hand something in,deadlines_overdue,test
+when are my exams,deadlines_exams,validation
+show my upcoming exam dates,deadlines_exams,validation
+do I have any midterms coming,deadlines_exams,validation
+my exam deadlines,deadlines_exams,test
+what tests am I sitting soon and when,deadlines_exams,test
+when is my next exm,deadlines_exams,test
+what assignments do I have due,deadlines_assignments,validation
+list my pending homework,deadlines_assignments,validation
+when are my assignments due,deadlines_assignments,validation
+any coursework sheets I still need to submit,deadlines_assignments,test
+show assignment deadlines for me,deadlines_assignments,test
+my asignments,deadlines_assignments,test
+when is my next project due,deadline_next_project,validation
+what is the nearest project deadline,deadline_next_project,validation
+next project submission?,deadline_next_project,validation
+how long until I have to deliver my upcoming project,deadline_next_project,test
+which project of mine is due first,deadline_next_project,test
+nxt project deadline,deadline_next_project,test
+which deadline should I tackle first,deadline_priority,validation
+what is my most urgent task,deadline_priority,validation
+prioritise my deadlines,deadline_priority,validation
+"out of everything due, what matters most right now",deadline_priority,test
+show my high priority items,deadline_priority,test
+what should i submit 1st,deadline_priority,test
+how can I improve my GPA,improve_gpa,validation
+give me advice to raise my grades,improve_gpa,validation
+what should I do to boost my cgpa,improve_gpa,validation
+recommend ways for me to get a higher average,improve_gpa,test
+help me pull my gpa up,improve_gpa,test
+how do i improv my gpa,improve_gpa,test
+what should I focus on studying,study_focus,validation
+which course needs most of my attention this term,study_focus,validation
+how should I split my study time,study_focus,validation
+what do you recommend I revise first,study_focus,test
+where should my effort go this week study wise,study_focus,test
+wich subject should i study more,study_focus,test
+what's the weather in Cairo,unsupported,validation
+order me a pizza,unsupported,validation
+who won the match last night,unsupported,validation
+write a poem about the sea,unsupported,validation
+change my grade in Calculus to an A,unsupported,validation
+show me another student's GPA,unsupported,validation
+what happens if I miss my flight,unsupported,validation
+asdfgh qwerty,unsupported,validation
+book me a taxi to the airport,unsupported,test
+what is the price of bitcoin,unsupported,test
+tell me a joke,unsupported,test
+can you delete my transcript,unsupported,test
+how do I cook rice,unsupported,test
+translate hello into spanish,unsupported,test
+recommend a movie for tonight,unsupported,test
+send an email to my friend,unsupported,test

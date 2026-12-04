@@ -1,0 +1,512 @@
+registration_number,course_code,course_name,semester_id,credit_hours,grade,grade_points,course_status,category
+123456,CS100,Introduction to Computing,2023-3,3,B,3.0,completed,Foundations
+123456,CS101,Programming I,2023-3,3,B,3.0,completed,Programming
+123456,MA101,Mathematics I,2023-3,3,B-,2.66,completed,Mathematics
+123456,PH101,Physics I,2023-3,3,C+,2.33,completed,Science
+123456,HU101,English Communication,2023-3,3,B+,3.33,completed,Humanities
+123456,CS102,Programming II,2024-1,3,B+,3.33,completed,Programming
+123456,MA102,Mathematics II,2024-1,3,C-,1.66,completed,Mathematics
+123456,MA103,Discrete Mathematics,2024-1,3,B+,3.33,completed,Mathematics
+123456,PH102,Physics II,2024-1,3,B,3.0,completed,Science
+123456,HU102,Technical Writing,2024-1,3,A-,3.66,completed,Humanities
+123456,CS201,Data Structures,2024-3,3,C,2.0,completed,Programming
+123456,ST201,Statistics,2024-3,3,C+,2.33,completed,Mathematics
+123456,MA201,Linear Algebra,2024-3,3,B+,3.33,completed,Mathematics
+123456,CS202,Digital Logic Design,2024-3,3,A,3.83,completed,Systems
+123456,HU201,Professional Ethics,2024-3,3,A,3.83,completed,Humanities
+123456,CS203,Object-Oriented Programming,2025-1,3,A-,3.66,completed,Programming
+123456,CS204,Computer Organization,2025-1,3,B+,3.33,completed,Systems
+123456,CS205,Database Systems,2025-1,3,A-,3.66,completed,Data
+123456,HU202,Introduction to Economics,2025-1,3,B,3.0,completed,Humanities
+123456,CS305,Theory of Computation,2025-1,3,A-,3.66,completed,Theory
+123456,CS301,Algorithms,2025-3,3,B+,3.33,completed,Theory
+123456,CS302,Software Engineering,2025-3,3,A-,3.66,completed,Software
+123456,CS307,Human-Computer Interaction,2025-3,3,A,3.83,completed,Software
+123456,CS304,Computer Networks,2025-3,3,A-,3.66,completed,Systems
+123456,HU301,Project Management,2025-3,3,A-,3.66,completed,Humanities
+123456,CS308,Artificial Intelligence,2026-1,3,A-,3.66,completed,Intelligent Systems
+123456,CS303,Operating Systems,2026-1,3,B+,3.33,completed,Systems
+123456,CS306,Web Development,2026-1,3,A,3.83,completed,Software
+123456,CS407,Mobile Application Development,2026-1,3,A,3.83,completed,Software
+123456,CS404,Information Security,2026-1,3,A-,3.66,completed,Systems
+123456,CS401,Machine Learning,2026-3,3,,,in_progress,Intelligent Systems
+123456,CS409,Data Mining,2026-3,3,,,in_progress,Data
+123456,CS410,Software Testing,2026-3,3,,,in_progress,Software
+123456,CS405,Distributed Systems,2026-3,3,,,in_progress,Systems
+123456,CS491,Graduation Project I,2026-3,3,,,in_progress,Project
+295761,PH101,Physics I,2022-3,3,B+,3.33,completed,Science
+295761,HU103,Study and Research Skills,2022-3,2,B+,3.33,completed,Humanities
+295761,HU101,English Communication,2022-3,3,B,3.0,completed,Humanities
+295761,MA101,Mathematics I,2022-3,3,B,3.0,completed,Mathematics
+295761,CS100,Introduction to Computing,2022-3,3,B+,3.33,completed,Foundations
+295761,MA102,Mathematics II,2023-1,3,B,3.0,completed,Mathematics
+295761,PH102,Physics II,2023-1,3,A-,3.66,completed,Science
+295761,MA103,Discrete Mathematics,2023-1,3,B+,3.33,completed,Mathematics
+295761,HU102,Technical Writing,2023-1,3,B+,3.33,completed,Humanities
+295761,CS101,Programming I,2023-1,3,B,3.0,completed,Programming
+295761,CS102,Programming II,2023-3,3,B,3.0,completed,Programming
+295761,HU201,Professional Ethics,2023-3,3,B+,3.33,completed,Humanities
+295761,ST201,Statistics,2023-3,3,B-,2.66,completed,Mathematics
+295761,HU202,Introduction to Economics,2023-3,3,A-,3.66,completed,Humanities
+295761,MA201,Linear Algebra,2023-3,3,B+,3.33,completed,Mathematics
+295761,CS205,Database Systems,2024-1,3,A-,3.66,completed,Data
+295761,CS203,Object-Oriented Programming,2024-1,3,B+,3.33,completed,Programming
+295761,CS201,Data Structures,2024-1,3,B-,2.66,completed,Programming
+295761,CS202,Digital Logic Design,2024-1,3,C+,2.33,completed,Systems
+295761,MA202,Differential Equations,2024-1,3,A-,3.66,completed,Mathematics
+295761,CS204,Computer Organization,2024-3,3,B,3.0,completed,Systems
+295761,CS307,Human-Computer Interaction,2024-3,3,B+,3.33,completed,Software
+295761,CS308,Artificial Intelligence,2024-3,3,A-,3.66,completed,Intelligent Systems
+295761,MA302,Operations Research,2024-3,3,B,3.0,completed,Mathematics
+295761,CS302,Software Engineering,2024-3,3,B,3.0,completed,Software
+295761,CS305,Theory of Computation,2025-1,3,B+,3.33,completed,Theory
+295761,CS306,Web Development,2025-1,3,B-,2.66,completed,Software
+295761,CS309,Computer Architecture,2025-1,3,W,,withdrawn,Systems
+295761,CS303,Operating Systems,2025-1,3,B+,3.33,completed,Systems
+295761,HU301,Project Management,2025-1,3,B+,3.33,completed,Humanities
+295761,CS309,Computer Architecture,2025-3,3,B,3.0,completed,Systems
+295761,MA301,Numerical Methods,2025-3,3,A-,3.66,completed,Mathematics
+295761,CS304,Computer Networks,2025-3,3,B+,3.33,completed,Systems
+295761,CS301,Algorithms,2025-3,3,B+,3.33,completed,Theory
+295761,CS413,Parallel Programming,2025-3,3,B,3.0,completed,Programming
+295761,CS414,Embedded Systems,2026-1,3,B,3.0,completed,Systems
+295761,CS404,Information Security,2026-1,3,A,3.83,completed,Systems
+295761,CS412,Computer Vision,2026-1,3,A,3.83,completed,Intelligent Systems
+295761,CS403,Compiler Design,2026-1,3,C+,2.33,completed,Theory
+295761,CS409,Data Mining,2026-1,3,B+,3.33,completed,Data
+295761,CS408,Computer Graphics,2026-3,3,,,in_progress,Software
+295761,CS410,Software Testing,2026-3,3,,,in_progress,Software
+295761,CS401,Machine Learning,2026-3,3,,,in_progress,Intelligent Systems
+295761,CS402,Natural Language Processing,2026-3,3,,,in_progress,Intelligent Systems
+295761,CS406,Cloud Computing,2026-3,3,,,in_progress,Systems
+264259,PH101,Physics I,2026-1,3,C+,2.33,completed,Science
+264259,CS101,Programming I,2026-1,3,B,3.0,completed,Programming
+264259,CS100,Introduction to Computing,2026-1,3,A-,3.66,completed,Foundations
+264259,HU101,English Communication,2026-1,3,B+,3.33,completed,Humanities
+264259,HU103,Study and Research Skills,2026-1,2,B+,3.33,completed,Humanities
+264259,HU102,Technical Writing,2026-3,3,,,in_progress,Humanities
+264259,CS102,Programming II,2026-3,3,,,in_progress,Programming
+264259,PH102,Physics II,2026-3,3,,,in_progress,Science
+264259,MA101,Mathematics I,2026-3,3,,,in_progress,Mathematics
+264259,CS202,Digital Logic Design,2026-3,3,,,in_progress,Systems
+201026,PH101,Physics I,2024-3,3,D,1.0,completed,Science
+201026,MA101,Mathematics I,2024-3,3,D+,1.33,completed,Mathematics
+201026,HU103,Study and Research Skills,2024-3,2,D,1.0,completed,Humanities
+201026,CS101,Programming I,2024-3,3,D+,1.33,completed,Programming
+201026,HU101,English Communication,2024-3,3,F,0.0,failed,Humanities
+201026,HU101,English Communication,2025-1,3,C-,1.66,completed,Humanities
+201026,PH102,Physics II,2025-1,3,C-,1.66,completed,Science
+201026,MA102,Mathematics II,2025-1,3,C,2.0,completed,Mathematics
+201026,MA103,Discrete Mathematics,2025-1,3,D,1.0,completed,Mathematics
+201026,CS100,Introduction to Computing,2025-3,3,C-,1.66,completed,Foundations
+201026,HU102,Technical Writing,2025-3,3,C,2.0,completed,Humanities
+201026,CS102,Programming II,2025-3,3,D+,1.33,completed,Programming
+201026,MA202,Differential Equations,2025-3,3,C+,2.33,completed,Mathematics
+201026,CS202,Digital Logic Design,2026-1,3,D,1.0,completed,Systems
+201026,CS201,Data Structures,2026-1,3,D+,1.33,completed,Programming
+201026,CS203,Object-Oriented Programming,2026-1,3,F,0.0,failed,Programming
+201026,CS205,Database Systems,2026-1,3,D+,1.33,completed,Data
+201026,CS203,Object-Oriented Programming,2026-3,3,,,in_progress,Programming
+201026,HU202,Introduction to Economics,2026-3,3,,,in_progress,Humanities
+201026,CS204,Computer Organization,2026-3,3,,,in_progress,Systems
+201026,HU201,Professional Ethics,2026-3,3,,,in_progress,Humanities
+246224,MA101,Mathematics I,2023-3,3,F,0.0,failed,Mathematics
+246224,CS100,Introduction to Computing,2023-3,3,D+,1.33,completed,Foundations
+246224,HU103,Study and Research Skills,2023-3,2,D,1.0,completed,Humanities
+246224,PH101,Physics I,2023-3,3,C-,1.66,completed,Science
+246224,HU101,English Communication,2023-3,3,C-,1.66,completed,Humanities
+246224,MA101,Mathematics I,2024-1,3,D,1.0,completed,Mathematics
+246224,CS101,Programming I,2024-1,3,D+,1.33,completed,Programming
+246224,HU102,Technical Writing,2024-1,3,W,,withdrawn,Humanities
+246224,PH102,Physics II,2024-1,3,D,1.0,completed,Science
+246224,CS102,Programming II,2024-3,3,D,1.0,completed,Programming
+246224,HU102,Technical Writing,2024-3,3,D+,1.33,completed,Humanities
+246224,MA103,Discrete Mathematics,2024-3,3,D,1.0,completed,Mathematics
+246224,MA102,Mathematics II,2024-3,3,C-,1.66,completed,Mathematics
+246224,MA202,Differential Equations,2025-1,3,C-,1.66,completed,Mathematics
+246224,MA201,Linear Algebra,2025-1,3,F,0.0,failed,Mathematics
+246224,HU202,Introduction to Economics,2025-1,3,D+,1.33,completed,Humanities
+246224,HU201,Professional Ethics,2025-1,3,D+,1.33,completed,Humanities
+246224,MA201,Linear Algebra,2025-3,3,D,1.0,completed,Mathematics
+246224,CS203,Object-Oriented Programming,2025-3,3,C-,1.66,completed,Programming
+246224,ST201,Statistics,2025-3,3,D,1.0,completed,Mathematics
+246224,CS205,Database Systems,2025-3,3,D+,1.33,completed,Data
+246224,CS202,Digital Logic Design,2026-1,3,D,1.0,completed,Systems
+246224,CS201,Data Structures,2026-1,3,W,,withdrawn,Programming
+246224,MA301,Numerical Methods,2026-1,3,D,1.0,completed,Mathematics
+246224,CS306,Web Development,2026-1,3,D+,1.33,completed,Software
+246224,CS201,Data Structures,2026-3,3,,,in_progress,Programming
+246224,CS204,Computer Organization,2026-3,3,,,in_progress,Systems
+246224,CS305,Theory of Computation,2026-3,3,,,in_progress,Theory
+246224,CS307,Human-Computer Interaction,2026-3,3,,,in_progress,Software
+210857,CS100,Introduction to Computing,2024-3,3,B,3.0,completed,Foundations
+210857,HU103,Study and Research Skills,2024-3,2,A-,3.66,completed,Humanities
+210857,MA101,Mathematics I,2024-3,3,F,0.0,failed,Mathematics
+210857,PH101,Physics I,2024-3,3,B+,3.33,completed,Science
+210857,CS101,Programming I,2024-3,3,B,3.0,completed,Programming
+210857,MA101,Mathematics I,2025-1,3,B-,2.66,completed,Mathematics
+210857,CS102,Programming II,2025-1,3,C,2.0,completed,Programming
+210857,PH102,Physics II,2025-1,3,B,3.0,completed,Science
+210857,HU101,English Communication,2025-1,3,A-,3.66,completed,Humanities
+210857,HU202,Introduction to Economics,2025-1,3,B,3.0,completed,Humanities
+210857,MA103,Discrete Mathematics,2025-3,3,B,3.0,completed,Mathematics
+210857,HU102,Technical Writing,2025-3,3,C+,2.33,completed,Humanities
+210857,MA102,Mathematics II,2025-3,3,B+,3.33,completed,Mathematics
+210857,CS201,Data Structures,2025-3,3,B,3.0,completed,Programming
+210857,HU201,Professional Ethics,2025-3,3,C+,2.33,completed,Humanities
+210857,CS203,Object-Oriented Programming,2026-1,3,B-,2.66,completed,Programming
+210857,ST201,Statistics,2026-1,3,B,3.0,completed,Mathematics
+210857,CS205,Database Systems,2026-1,3,B-,2.66,completed,Data
+210857,CS202,Digital Logic Design,2026-1,3,B+,3.33,completed,Systems
+210857,MA202,Differential Equations,2026-1,3,C,2.0,completed,Mathematics
+210857,MA201,Linear Algebra,2026-3,3,,,in_progress,Mathematics
+210857,CS204,Computer Organization,2026-3,3,,,in_progress,Systems
+210857,HU301,Project Management,2026-3,3,,,in_progress,Humanities
+210857,CS307,Human-Computer Interaction,2026-3,3,,,in_progress,Software
+210857,CS301,Algorithms,2026-3,3,,,in_progress,Theory
+226753,MA101,Mathematics I,2025-3,3,B+,3.33,completed,Mathematics
+226753,HU103,Study and Research Skills,2025-3,2,A+,4.0,completed,Humanities
+226753,CS101,Programming I,2025-3,3,B+,3.33,completed,Programming
+226753,HU101,English Communication,2025-3,3,A-,3.66,completed,Humanities
+226753,CS100,Introduction to Computing,2025-3,3,B-,2.66,completed,Foundations
+226753,PH101,Physics I,2025-3,3,A,3.83,completed,Science
+226753,PH102,Physics II,2026-1,3,A+,4.0,completed,Science
+226753,MA103,Discrete Mathematics,2026-1,3,B,3.0,completed,Mathematics
+226753,HU102,Technical Writing,2026-1,3,A-,3.66,completed,Humanities
+226753,MA102,Mathematics II,2026-1,3,A+,4.0,completed,Mathematics
+226753,CS102,Programming II,2026-1,3,B+,3.33,completed,Programming
+226753,CS202,Digital Logic Design,2026-1,3,B-,2.66,completed,Systems
+226753,HU201,Professional Ethics,2026-2,3,A+,4.0,completed,Humanities
+226753,CS205,Database Systems,2026-2,3,A-,3.66,completed,Data
+226753,CS203,Object-Oriented Programming,2026-3,3,,,in_progress,Programming
+226753,MA202,Differential Equations,2026-3,3,,,in_progress,Mathematics
+226753,ST201,Statistics,2026-3,3,,,in_progress,Mathematics
+226753,HU202,Introduction to Economics,2026-3,3,,,in_progress,Humanities
+226753,MA201,Linear Algebra,2026-3,3,,,in_progress,Mathematics
+226753,CS201,Data Structures,2026-3,3,,,in_progress,Programming
+222595,MA101,Mathematics I,2023-3,3,B,3.0,completed,Mathematics
+222595,PH101,Physics I,2023-3,3,A-,3.66,completed,Science
+222595,HU101,English Communication,2023-3,3,B,3.0,completed,Humanities
+222595,HU103,Study and Research Skills,2023-3,2,A+,4.0,completed,Humanities
+222595,CS101,Programming I,2023-3,3,B+,3.33,completed,Programming
+222595,HU102,Technical Writing,2024-1,3,B+,3.33,completed,Humanities
+222595,CS100,Introduction to Computing,2024-1,3,A,3.83,completed,Foundations
+222595,MA103,Discrete Mathematics,2024-1,3,A,3.83,completed,Mathematics
+222595,MA102,Mathematics II,2024-1,3,B,3.0,completed,Mathematics
+222595,PH102,Physics II,2024-1,3,A-,3.66,completed,Science
+222595,CS102,Programming II,2024-2,3,B,3.0,completed,Programming
+222595,CS202,Digital Logic Design,2024-2,3,B,3.0,completed,Systems
+222595,CS203,Object-Oriented Programming,2024-3,3,A-,3.66,completed,Programming
+222595,ST201,Statistics,2024-3,3,A+,4.0,completed,Mathematics
+222595,CS204,Computer Organization,2024-3,3,B,3.0,completed,Systems
+222595,HU202,Introduction to Economics,2024-3,3,B,3.0,completed,Humanities
+222595,CS205,Database Systems,2024-3,3,A+,4.0,completed,Data
+222595,MA202,Differential Equations,2025-1,3,A+,4.0,completed,Mathematics
+222595,CS201,Data Structures,2025-1,3,B,3.0,completed,Programming
+222595,HU201,Professional Ethics,2025-1,3,A+,4.0,completed,Humanities
+222595,MA201,Linear Algebra,2025-1,3,A+,4.0,completed,Mathematics
+222595,CS309,Computer Architecture,2025-1,3,A-,3.66,completed,Systems
+222595,CS303,Operating Systems,2025-2,3,B,3.0,completed,Systems
+222595,CS302,Software Engineering,2025-2,3,B+,3.33,completed,Software
+222595,MA302,Operations Research,2025-3,3,B+,3.33,completed,Mathematics
+222595,CS305,Theory of Computation,2025-3,3,B,3.0,completed,Theory
+222595,CS304,Computer Networks,2025-3,3,B,3.0,completed,Systems
+222595,CS308,Artificial Intelligence,2025-3,3,B+,3.33,completed,Intelligent Systems
+222595,HU301,Project Management,2025-3,3,B+,3.33,completed,Humanities
+222595,CS307,Human-Computer Interaction,2026-1,3,A+,4.0,completed,Software
+222595,MA301,Numerical Methods,2026-1,3,A-,3.66,completed,Mathematics
+222595,CS301,Algorithms,2026-1,3,B+,3.33,completed,Theory
+222595,CS306,Web Development,2026-1,3,B+,3.33,completed,Software
+222595,CS405,Distributed Systems,2026-1,3,B+,3.33,completed,Systems
+222595,CS402,Natural Language Processing,2026-2,3,B+,3.33,completed,Intelligent Systems
+222595,CS491,Graduation Project I,2026-2,3,B+,3.33,completed,Project
+222595,CS401,Machine Learning,2026-3,3,,,in_progress,Intelligent Systems
+222595,CS492,Graduation Project II,2026-3,4,,,in_progress,Project
+222595,CS414,Embedded Systems,2026-3,3,,,in_progress,Systems
+222595,CS406,Cloud Computing,2026-3,3,,,in_progress,Systems
+213120,MA101,Mathematics I,2025-3,3,B-,2.66,completed,Mathematics
+213120,CS100,Introduction to Computing,2025-3,3,B-,2.66,completed,Foundations
+213120,HU101,English Communication,2025-3,3,B-,2.66,completed,Humanities
+213120,PH101,Physics I,2025-3,3,B+,3.33,completed,Science
+213120,CS101,Programming I,2025-3,3,C,2.0,completed,Programming
+213120,CS102,Programming II,2026-1,3,C+,2.33,completed,Programming
+213120,MA102,Mathematics II,2026-1,3,C+,2.33,completed,Mathematics
+213120,MA103,Discrete Mathematics,2026-1,3,C+,2.33,completed,Mathematics
+213120,HU103,Study and Research Skills,2026-1,2,C+,2.33,completed,Humanities
+213120,PH102,Physics II,2026-1,3,B-,2.66,completed,Science
+213120,HU102,Technical Writing,2026-3,3,,,in_progress,Humanities
+213120,HU201,Professional Ethics,2026-3,3,,,in_progress,Humanities
+213120,CS202,Digital Logic Design,2026-3,3,,,in_progress,Systems
+213120,HU202,Introduction to Economics,2026-3,3,,,in_progress,Humanities
+213120,MA201,Linear Algebra,2026-3,3,,,in_progress,Mathematics
+269200,HU101,English Communication,2024-3,3,B,3.0,completed,Humanities
+269200,CS101,Programming I,2024-3,3,B-,2.66,completed,Programming
+269200,CS100,Introduction to Computing,2024-3,3,A+,4.0,completed,Foundations
+269200,HU103,Study and Research Skills,2024-3,2,A-,3.66,completed,Humanities
+269200,MA101,Mathematics I,2024-3,3,B-,2.66,completed,Mathematics
+269200,PH101,Physics I,2025-1,3,B+,3.33,completed,Science
+269200,HU102,Technical Writing,2025-1,3,B-,2.66,completed,Humanities
+269200,MA102,Mathematics II,2025-1,3,B,3.0,completed,Mathematics
+269200,CS102,Programming II,2025-1,3,A-,3.66,completed,Programming
+269200,MA103,Discrete Mathematics,2025-1,3,W,,withdrawn,Mathematics
+269200,MA103,Discrete Mathematics,2025-2,3,C+,2.33,completed,Mathematics
+269200,PH102,Physics II,2025-2,3,B,3.0,completed,Science
+269200,ST201,Statistics,2025-3,3,B+,3.33,completed,Mathematics
+269200,CS201,Data Structures,2025-3,3,B,3.0,completed,Programming
+269200,CS203,Object-Oriented Programming,2025-3,3,B-,2.66,completed,Programming
+269200,MA202,Differential Equations,2025-3,3,B,3.0,completed,Mathematics
+269200,CS205,Database Systems,2025-3,3,B-,2.66,completed,Data
+269200,MA201,Linear Algebra,2026-1,3,B-,2.66,completed,Mathematics
+269200,HU201,Professional Ethics,2026-1,3,B-,2.66,completed,Humanities
+269200,HU202,Introduction to Economics,2026-1,3,B+,3.33,completed,Humanities
+269200,CS202,Digital Logic Design,2026-1,3,B+,3.33,completed,Systems
+269200,CS308,Artificial Intelligence,2026-1,3,B,3.0,completed,Intelligent Systems
+269200,CS204,Computer Organization,2026-2,3,B,3.0,completed,Systems
+269200,HU301,Project Management,2026-2,3,B,3.0,completed,Humanities
+269200,MA301,Numerical Methods,2026-3,3,,,in_progress,Mathematics
+269200,CS305,Theory of Computation,2026-3,3,,,in_progress,Theory
+269200,CS301,Algorithms,2026-3,3,,,in_progress,Theory
+269200,CS307,Human-Computer Interaction,2026-3,3,,,in_progress,Software
+269200,CS303,Operating Systems,2026-3,3,,,in_progress,Systems
+273434,MA101,Mathematics I,2023-3,3,C-,1.66,completed,Mathematics
+273434,CS100,Introduction to Computing,2023-3,3,C+,2.33,completed,Foundations
+273434,CS101,Programming I,2023-3,3,B-,2.66,completed,Programming
+273434,HU103,Study and Research Skills,2023-3,2,B,3.0,completed,Humanities
+273434,HU101,English Communication,2023-3,3,C,2.0,completed,Humanities
+273434,CS102,Programming II,2024-1,3,C-,1.66,completed,Programming
+273434,MA103,Discrete Mathematics,2024-1,3,C+,2.33,completed,Mathematics
+273434,HU102,Technical Writing,2024-1,3,C,2.0,completed,Humanities
+273434,PH101,Physics I,2024-1,3,C+,2.33,completed,Science
+273434,MA102,Mathematics II,2024-1,3,B+,3.33,completed,Mathematics
+273434,PH102,Physics II,2024-3,3,B,3.0,completed,Science
+273434,CS202,Digital Logic Design,2024-3,3,B-,2.66,completed,Systems
+273434,MA201,Linear Algebra,2024-3,3,W,,withdrawn,Mathematics
+273434,HU201,Professional Ethics,2024-3,3,B,3.0,completed,Humanities
+273434,CS205,Database Systems,2024-3,3,B-,2.66,completed,Data
+273434,MA201,Linear Algebra,2025-1,3,B-,2.66,completed,Mathematics
+273434,CS204,Computer Organization,2025-1,3,C,2.0,completed,Systems
+273434,CS203,Object-Oriented Programming,2025-1,3,B,3.0,completed,Programming
+273434,HU202,Introduction to Economics,2025-1,3,C,2.0,completed,Humanities
+273434,CS201,Data Structures,2025-1,3,C,2.0,completed,Programming
+273434,MA202,Differential Equations,2025-3,3,B-,2.66,completed,Mathematics
+273434,ST201,Statistics,2025-3,3,C,2.0,completed,Mathematics
+273434,CS303,Operating Systems,2025-3,3,C+,2.33,completed,Systems
+273434,CS309,Computer Architecture,2025-3,3,B,3.0,completed,Systems
+273434,CS302,Software Engineering,2025-3,3,C+,2.33,completed,Software
+273434,CS305,Theory of Computation,2026-1,3,C,2.0,completed,Theory
+273434,CS308,Artificial Intelligence,2026-1,3,B+,3.33,completed,Intelligent Systems
+273434,CS306,Web Development,2026-1,3,B-,2.66,completed,Software
+273434,CS301,Algorithms,2026-1,3,A-,3.66,completed,Theory
+273434,MA302,Operations Research,2026-1,3,B-,2.66,completed,Mathematics
+273434,CS307,Human-Computer Interaction,2026-3,3,,,in_progress,Software
+273434,CS304,Computer Networks,2026-3,3,,,in_progress,Systems
+273434,HU301,Project Management,2026-3,3,,,in_progress,Humanities
+273434,MA301,Numerical Methods,2026-3,3,,,in_progress,Mathematics
+273434,CS408,Computer Graphics,2026-3,3,,,in_progress,Software
+226700,PH101,Physics I,2025-3,3,B+,3.33,completed,Science
+226700,CS100,Introduction to Computing,2025-3,3,B+,3.33,completed,Foundations
+226700,MA101,Mathematics I,2025-3,3,C+,2.33,completed,Mathematics
+226700,CS101,Programming I,2025-3,3,A-,3.66,completed,Programming
+226700,HU103,Study and Research Skills,2025-3,2,B+,3.33,completed,Humanities
+226700,CS102,Programming II,2026-1,3,B+,3.33,completed,Programming
+226700,MA103,Discrete Mathematics,2026-1,3,B,3.0,completed,Mathematics
+226700,PH102,Physics II,2026-1,3,A,3.83,completed,Science
+226700,HU101,English Communication,2026-1,3,B,3.0,completed,Humanities
+226700,MA102,Mathematics II,2026-1,3,B,3.0,completed,Mathematics
+226700,HU102,Technical Writing,2026-3,3,,,in_progress,Humanities
+226700,CS201,Data Structures,2026-3,3,,,in_progress,Programming
+226700,MA201,Linear Algebra,2026-3,3,,,in_progress,Mathematics
+226700,MA202,Differential Equations,2026-3,3,,,in_progress,Mathematics
+226700,CS203,Object-Oriented Programming,2026-3,3,,,in_progress,Programming
+248767,HU101,English Communication,2024-3,3,B-,2.66,completed,Humanities
+248767,PH101,Physics I,2024-3,3,C-,1.66,completed,Science
+248767,MA101,Mathematics I,2024-3,3,C+,2.33,completed,Mathematics
+248767,CS101,Programming I,2024-3,3,D+,1.33,completed,Programming
+248767,HU102,Technical Writing,2025-1,3,C,2.0,completed,Humanities
+248767,MA102,Mathematics II,2025-1,3,C-,1.66,completed,Mathematics
+248767,MA103,Discrete Mathematics,2025-1,3,C+,2.33,completed,Mathematics
+248767,CS100,Introduction to Computing,2025-1,3,B-,2.66,completed,Foundations
+248767,CS102,Programming II,2025-2,3,C+,2.33,completed,Programming
+248767,PH102,Physics II,2025-2,3,C,2.0,completed,Science
+248767,HU103,Study and Research Skills,2025-3,2,C,2.0,completed,Humanities
+248767,CS202,Digital Logic Design,2025-3,3,C+,2.33,completed,Systems
+248767,MA201,Linear Algebra,2025-3,3,C-,1.66,completed,Mathematics
+248767,MA202,Differential Equations,2025-3,3,C+,2.33,completed,Mathematics
+248767,HU201,Professional Ethics,2026-1,3,B-,2.66,completed,Humanities
+248767,CS204,Computer Organization,2026-1,3,B-,2.66,completed,Systems
+248767,CS205,Database Systems,2026-1,3,C+,2.33,completed,Data
+248767,ST201,Statistics,2026-1,3,C,2.0,completed,Mathematics
+248767,CS203,Object-Oriented Programming,2026-2,3,C+,2.33,completed,Programming
+248767,HU202,Introduction to Economics,2026-2,3,C,2.0,completed,Humanities
+248767,CS201,Data Structures,2026-3,3,,,in_progress,Programming
+248767,CS302,Software Engineering,2026-3,3,,,in_progress,Software
+248767,CS309,Computer Architecture,2026-3,3,,,in_progress,Systems
+248767,HU301,Project Management,2026-3,3,,,in_progress,Humanities
+223054,CS101,Programming I,2023-3,3,B,3.0,completed,Programming
+223054,MA101,Mathematics I,2023-3,3,A-,3.66,completed,Mathematics
+223054,CS100,Introduction to Computing,2023-3,3,A,3.83,completed,Foundations
+223054,PH101,Physics I,2023-3,3,A,3.83,completed,Science
+223054,HU103,Study and Research Skills,2023-3,2,B+,3.33,completed,Humanities
+223054,HU101,English Communication,2023-3,3,B-,2.66,completed,Humanities
+223054,CS102,Programming II,2024-1,3,A+,4.0,completed,Programming
+223054,MA103,Discrete Mathematics,2024-1,3,B+,3.33,completed,Mathematics
+223054,MA102,Mathematics II,2024-1,3,A-,3.66,completed,Mathematics
+223054,PH102,Physics II,2024-1,3,A-,3.66,completed,Science
+223054,HU102,Technical Writing,2024-1,3,A+,4.0,completed,Humanities
+223054,MA201,Linear Algebra,2024-1,3,A-,3.66,completed,Mathematics
+223054,HU202,Introduction to Economics,2024-3,3,B+,3.33,completed,Humanities
+223054,ST201,Statistics,2024-3,3,A-,3.66,completed,Mathematics
+223054,CS203,Object-Oriented Programming,2024-3,3,B,3.0,completed,Programming
+223054,CS201,Data Structures,2024-3,3,A-,3.66,completed,Programming
+223054,HU201,Professional Ethics,2024-3,3,A+,4.0,completed,Humanities
+223054,CS205,Database Systems,2024-3,3,A-,3.66,completed,Data
+223054,CS202,Digital Logic Design,2025-1,3,A-,3.66,completed,Systems
+223054,MA202,Differential Equations,2025-1,3,B+,3.33,completed,Mathematics
+223054,MA301,Numerical Methods,2025-1,3,A,3.83,completed,Mathematics
+223054,CS308,Artificial Intelligence,2025-1,3,A,3.83,completed,Intelligent Systems
+223054,CS302,Software Engineering,2025-1,3,A+,4.0,completed,Software
+223054,CS306,Web Development,2025-1,3,B,3.0,completed,Software
+223054,CS204,Computer Organization,2025-3,3,B+,3.33,completed,Systems
+223054,CS307,Human-Computer Interaction,2025-3,3,A+,4.0,completed,Software
+223054,CS305,Theory of Computation,2025-3,3,B+,3.33,completed,Theory
+223054,CS301,Algorithms,2025-3,3,B+,3.33,completed,Theory
+223054,MA302,Operations Research,2025-3,3,A,3.83,completed,Mathematics
+223054,HU301,Project Management,2025-3,3,A+,4.0,completed,Humanities
+223054,CS304,Computer Networks,2026-1,3,A,3.83,completed,Systems
+223054,CS309,Computer Architecture,2026-1,3,B+,3.33,completed,Systems
+223054,CS303,Operating Systems,2026-1,3,A,3.83,completed,Systems
+223054,CS411,Advanced Databases,2026-1,3,A-,3.66,completed,Data
+223054,CS491,Graduation Project I,2026-1,3,B,3.0,completed,Project
+223054,CS402,Natural Language Processing,2026-1,3,A,3.83,completed,Intelligent Systems
+223054,CS414,Embedded Systems,2026-3,3,,,in_progress,Systems
+223054,CS410,Software Testing,2026-3,3,,,in_progress,Software
+223054,CS404,Information Security,2026-3,3,,,in_progress,Systems
+223054,CS406,Cloud Computing,2026-3,3,,,in_progress,Systems
+223054,CS492,Graduation Project II,2026-3,4,,,in_progress,Project
+272277,MA101,Mathematics I,2026-1,3,C-,1.66,completed,Mathematics
+272277,HU101,English Communication,2026-1,3,B-,2.66,completed,Humanities
+272277,PH101,Physics I,2026-1,3,C+,2.33,completed,Science
+272277,HU103,Study and Research Skills,2026-1,2,C,2.0,completed,Humanities
+272277,MA103,Discrete Mathematics,2026-2,3,C+,2.33,completed,Mathematics
+272277,CS101,Programming I,2026-2,3,W,,withdrawn,Programming
+272277,PH102,Physics II,2026-3,3,,,in_progress,Science
+272277,HU102,Technical Writing,2026-3,3,,,in_progress,Humanities
+272277,CS100,Introduction to Computing,2026-3,3,,,in_progress,Foundations
+272277,CS101,Programming I,2026-3,3,,,in_progress,Programming
+284233,PH101,Physics I,2024-3,3,B,3.0,completed,Science
+284233,HU101,English Communication,2024-3,3,A-,3.66,completed,Humanities
+284233,HU103,Study and Research Skills,2024-3,2,B-,2.66,completed,Humanities
+284233,CS101,Programming I,2024-3,3,A,3.83,completed,Programming
+284233,MA101,Mathematics I,2024-3,3,B+,3.33,completed,Mathematics
+284233,PH102,Physics II,2025-1,3,B,3.0,completed,Science
+284233,MA103,Discrete Mathematics,2025-1,3,B-,2.66,completed,Mathematics
+284233,CS102,Programming II,2025-1,3,A+,4.0,completed,Programming
+284233,MA102,Mathematics II,2025-1,3,B+,3.33,completed,Mathematics
+284233,CS100,Introduction to Computing,2025-1,3,B,3.0,completed,Foundations
+284233,HU102,Technical Writing,2025-3,3,A,3.83,completed,Humanities
+284233,MA201,Linear Algebra,2025-3,3,A,3.83,completed,Mathematics
+284233,CS205,Database Systems,2025-3,3,B,3.0,completed,Data
+284233,MA202,Differential Equations,2025-3,3,A,3.83,completed,Mathematics
+284233,ST201,Statistics,2025-3,3,A+,4.0,completed,Mathematics
+284233,CS202,Digital Logic Design,2026-1,3,A,3.83,completed,Systems
+284233,CS203,Object-Oriented Programming,2026-1,3,A-,3.66,completed,Programming
+284233,CS201,Data Structures,2026-1,3,A,3.83,completed,Programming
+284233,HU201,Professional Ethics,2026-1,3,B-,2.66,completed,Humanities
+284233,HU202,Introduction to Economics,2026-1,3,A-,3.66,completed,Humanities
+284233,CS204,Computer Organization,2026-3,3,,,in_progress,Systems
+284233,CS306,Web Development,2026-3,3,,,in_progress,Software
+284233,CS302,Software Engineering,2026-3,3,,,in_progress,Software
+284233,CS308,Artificial Intelligence,2026-3,3,,,in_progress,Intelligent Systems
+284233,CS305,Theory of Computation,2026-3,3,,,in_progress,Theory
+243960,HU101,English Communication,2025-3,3,B+,3.33,completed,Humanities
+243960,CS101,Programming I,2025-3,3,B,3.0,completed,Programming
+243960,MA101,Mathematics I,2025-3,3,B,3.0,completed,Mathematics
+243960,HU103,Study and Research Skills,2025-3,2,B,3.0,completed,Humanities
+243960,PH101,Physics I,2025-3,3,B,3.0,completed,Science
+243960,CS100,Introduction to Computing,2026-1,3,C,2.0,completed,Foundations
+243960,CS102,Programming II,2026-1,3,C,2.0,completed,Programming
+243960,MA103,Discrete Mathematics,2026-1,3,B-,2.66,completed,Mathematics
+243960,PH102,Physics II,2026-1,3,B,3.0,completed,Science
+243960,HU102,Technical Writing,2026-1,3,B,3.0,completed,Humanities
+243960,MA102,Mathematics II,2026-2,3,C+,2.33,completed,Mathematics
+243960,HU202,Introduction to Economics,2026-2,3,B,3.0,completed,Humanities
+243960,CS202,Digital Logic Design,2026-3,3,,,in_progress,Systems
+243960,ST201,Statistics,2026-3,3,,,in_progress,Mathematics
+243960,MA202,Differential Equations,2026-3,3,,,in_progress,Mathematics
+243960,HU201,Professional Ethics,2026-3,3,,,in_progress,Humanities
+243960,CS201,Data Structures,2026-3,3,,,in_progress,Programming
+202759,CS101,Programming I,2023-3,3,B,3.0,completed,Programming
+202759,PH101,Physics I,2023-3,3,B+,3.33,completed,Science
+202759,MA101,Mathematics I,2023-3,3,B+,3.33,completed,Mathematics
+202759,CS100,Introduction to Computing,2023-3,3,C+,2.33,completed,Foundations
+202759,HU103,Study and Research Skills,2023-3,2,B-,2.66,completed,Humanities
+202759,MA102,Mathematics II,2024-1,3,B-,2.66,completed,Mathematics
+202759,MA103,Discrete Mathematics,2024-1,3,B,3.0,completed,Mathematics
+202759,HU101,English Communication,2024-1,3,B-,2.66,completed,Humanities
+202759,CS102,Programming II,2024-1,3,C+,2.33,completed,Programming
+202759,PH102,Physics II,2024-1,3,C-,1.66,completed,Science
+202759,HU102,Technical Writing,2024-3,3,B-,2.66,completed,Humanities
+202759,ST201,Statistics,2024-3,3,B-,2.66,completed,Mathematics
+202759,HU202,Introduction to Economics,2024-3,3,B-,2.66,completed,Humanities
+202759,CS202,Digital Logic Design,2024-3,3,B,3.0,completed,Systems
+202759,CS203,Object-Oriented Programming,2024-3,3,B-,2.66,completed,Programming
+202759,CS201,Data Structures,2025-1,3,C,2.0,completed,Programming
+202759,MA201,Linear Algebra,2025-1,3,B+,3.33,completed,Mathematics
+202759,CS205,Database Systems,2025-1,3,B,3.0,completed,Data
+202759,CS204,Computer Organization,2025-1,3,B-,2.66,completed,Systems
+202759,MA202,Differential Equations,2025-1,3,B,3.0,completed,Mathematics
+202759,HU201,Professional Ethics,2025-3,3,B-,2.66,completed,Humanities
+202759,CS306,Web Development,2025-3,3,B-,2.66,completed,Software
+202759,CS301,Algorithms,2025-3,3,B,3.0,completed,Theory
+202759,MA301,Numerical Methods,2025-3,3,B-,2.66,completed,Mathematics
+202759,CS308,Artificial Intelligence,2025-3,3,B+,3.33,completed,Intelligent Systems
+202759,CS305,Theory of Computation,2026-1,3,B-,2.66,completed,Theory
+202759,CS304,Computer Networks,2026-1,3,B-,2.66,completed,Systems
+202759,CS309,Computer Architecture,2026-1,3,C,2.0,completed,Systems
+202759,HU301,Project Management,2026-1,3,B+,3.33,completed,Humanities
+202759,MA302,Operations Research,2026-1,3,B,3.0,completed,Mathematics
+202759,CS302,Software Engineering,2026-3,3,,,in_progress,Software
+202759,CS303,Operating Systems,2026-3,3,,,in_progress,Systems
+202759,CS307,Human-Computer Interaction,2026-3,3,,,in_progress,Software
+202759,CS407,Mobile Application Development,2026-3,3,,,in_progress,Software
+202759,CS402,Natural Language Processing,2026-3,3,,,in_progress,Intelligent Systems
+248718,CS100,Introduction to Computing,2025-3,3,B+,3.33,completed,Foundations
+248718,MA101,Mathematics I,2025-3,3,B+,3.33,completed,Mathematics
+248718,CS101,Programming I,2025-3,3,B+,3.33,completed,Programming
+248718,HU101,English Communication,2025-3,3,B,3.0,completed,Humanities
+248718,PH101,Physics I,2025-3,3,B-,2.66,completed,Science
+248718,HU102,Technical Writing,2026-1,3,B,3.0,completed,Humanities
+248718,PH102,Physics II,2026-1,3,A,3.83,completed,Science
+248718,MA103,Discrete Mathematics,2026-1,3,B+,3.33,completed,Mathematics
+248718,CS102,Programming II,2026-1,3,B+,3.33,completed,Programming
+248718,MA102,Mathematics II,2026-1,3,B,3.0,completed,Mathematics
+248718,HU103,Study and Research Skills,2026-3,2,,,in_progress,Humanities
+248718,HU202,Introduction to Economics,2026-3,3,,,in_progress,Humanities
+248718,ST201,Statistics,2026-3,3,,,in_progress,Mathematics
+248718,CS202,Digital Logic Design,2026-3,3,,,in_progress,Systems
+248718,HU201,Professional Ethics,2026-3,3,,,in_progress,Humanities
+282260,CS100,Introduction to Computing,2024-3,3,B,3.0,completed,Foundations
+282260,PH101,Physics I,2024-3,3,B-,2.66,completed,Science
+282260,CS101,Programming I,2024-3,3,B-,2.66,completed,Programming
+282260,MA101,Mathematics I,2024-3,3,B,3.0,completed,Mathematics
+282260,HU103,Study and Research Skills,2024-3,2,C,2.0,completed,Humanities
+282260,PH102,Physics II,2025-1,3,B,3.0,completed,Science
+282260,CS102,Programming II,2025-1,3,B-,2.66,completed,Programming
+282260,HU101,English Communication,2025-1,3,B-,2.66,completed,Humanities
+282260,MA102,Mathematics II,2025-1,3,C+,2.33,completed,Mathematics
+282260,MA103,Discrete Mathematics,2025-1,3,B-,2.66,completed,Mathematics
+282260,HU102,Technical Writing,2025-3,3,C+,2.33,completed,Humanities
+282260,ST201,Statistics,2025-3,3,C+,2.33,completed,Mathematics
+282260,HU201,Professional Ethics,2025-3,3,B-,2.66,completed,Humanities
+282260,CS202,Digital Logic Design,2025-3,3,C-,1.66,completed,Systems
+282260,MA202,Differential Equations,2025-3,3,B-,2.66,completed,Mathematics
+282260,CS204,Computer Organization,2026-1,3,C+,2.33,completed,Systems
+282260,CS203,Object-Oriented Programming,2026-1,3,B,3.0,completed,Programming
+282260,MA201,Linear Algebra,2026-1,3,B-,2.66,completed,Mathematics
+282260,CS201,Data Structures,2026-1,3,C,2.0,completed,Programming
+282260,CS205,Database Systems,2026-1,3,C+,2.33,completed,Data
+282260,HU202,Introduction to Economics,2026-3,3,,,in_progress,Humanities
+282260,CS307,Human-Computer Interaction,2026-3,3,,,in_progress,Software
+282260,MA301,Numerical Methods,2026-3,3,,,in_progress,Mathematics
+282260,CS309,Computer Architecture,2026-3,3,,,in_progress,Systems
+282260,CS306,Web Development,2026-3,3,,,in_progress,Software

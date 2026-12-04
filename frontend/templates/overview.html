@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% from "macros.html" import task_row with context %}
+{% block page %}Overview{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>{{ greeting }}, {{ first_name }}.</h1>
+    <p>Welcome back, {{ g.student.full_name }}. Here is your academic overview.</p>
+  </div>
+  <p class="small muted">{{ g.student.major }}{% if g.student.department != g.student.major %} &middot; {{ g.student.department }}{% else %} department{% endif %}<br>Year {{ g.student.academic_year }} &middot; {{ g.student.registration_status }}</p>
+</div>
+
+{% if nearest %}<div class="notice warn" role="status"><strong>{{ nearest.deadline.title }}</strong> is {{ nearest.when }}
+  ({{ nearest.deadline.due_date.strftime('%d %B') }}).{% if reminder_count > 1 %} <a href="{{ url_for('deadlines') }}">{{ reminder_count }} items need attention</a>.{% endif %}</div>{% endif %}
+{% if overdue %}<div class="notice danger">{{ overdue }} task{{ 's are' if overdue != 1 else ' is' }} overdue. <a href="{{ url_for('deadlines', view='overdue') }}">Review</a></div>{% endif %}
+
+<dl class="metrics">
+  <div><dt>Cumulative GPA</dt><dd>{{ '%.2f'|format(summary.cumulative) if summary else '-' }}<small>{% if summary and summary.cumulative_change is not none %}{{ '%+.2f'|format(summary.cumulative_change) }} since {{ summary.previous.semester_name }}{% else %}No earlier semester{% endif %}</small></dd></div>
+  <div><dt>Latest semester GPA</dt><dd>{{ '%.2f'|format(summary.latest.semester_gpa) if summary else '-' }}<small>{{ summary.latest.semester_name if summary else 'Not available' }}</small></dd></div>
+  <div><dt>Completed credit hours</dt><dd>{{ progress.completed }}<small>of {{ progress.total }}</small></dd></div>
+  <div><dt>Remaining credit hours</dt><dd>{{ progress.remaining }}<small>{{ progress.in_progress }} in progress now</small></dd></div>
+  <div><dt>Academic status</dt><dd style="font-size:15px">{{ g.student.academic_status }}<small>{{ g.student.registration_status }}</small></dd></div>
+</dl>
+
+<div class="columns">
+  <section class="section" aria-labelledby="gpa-title">
+    <div class="section-head"><h2 id="gpa-title">GPA history</h2><a href="{{ url_for('analytics') }}">Open analytics</a></div>
+    {% if chart.labels %}<div class="chart" id="gpa-chart" role="img" aria-label="Semester and cumulative GPA by semester. The same numbers are in Academic Records."></div>
+    {% else %}<div class="empty">No completed semester yet.</div>{% endif %}
+  </section>
+  <section class="section" aria-labelledby="progress-title">
+    <div class="section-head"><h2 id="progress-title">Degree progress</h2><span class="num">{{ progress.percent }}%</span></div>
+    <progress class="progress" max="{{ progress.total }}" value="{{ progress.completed }}" aria-label="Credit hours completed">{{ progress.percent }}%</progress>
+    <dl class="facts">
+      <dt>Completed</dt><dd>{{ progress.completed }} hours</dd>
+      <dt>In progress</dt><dd>{{ progress.in_progress }} hours</dd>
+      <dt>Remaining</dt><dd>{{ progress.remaining }} hours</dd>
+      <dt>Required</dt><dd>{{ progress.total }} hours</dd>
+    </dl>
+  </section>
+</div>
+
+<div class="columns">
+  <section class="section" aria-labelledby="due-title">
+    <div class="section-head"><h2 id="due-title">Deadlines</h2><a href="{{ url_for('deadlines', view='all') }}">View all</a></div>
+    {% if upcoming %}<ul class="rows">{% for task in upcoming %}{{ task_row(task, url_for('overview')) }}{% endfor %}</ul>
+    {% else %}<div class="empty">No open deadlines in your records.</div>{% endif %}
+    {% if completed %}<p class="small muted" style="margin-top:8px">Recently completed: {% for t in completed %}{{ t.deadline.title }}{{ ', ' if not loop.last }}{% endfor %}</p>{% endif %}
+  </section>
+  <section class="section" aria-labelledby="recent-title">
+    <div class="section-head"><h2 id="recent-title">Recent activity</h2></div>
+    {% if activity.semester %}
+    <p class="muted">{{ activity.semester.semester_name }} result: semester GPA {{ '%.2f'|format(activity.semester.semester_gpa) }}</p>
+    <ul class="rows">{% for c in activity.courses %}<li><span>{{ c.course_name }}</span><span class="tag {{ 'overdue' if c.course_status == 'failed' else '' }}">{{ c.grade }}</span></li>{% endfor %}</ul>
+    {% else %}<div class="empty">No results recorded yet.</div>{% endif %}
+    {% if added %}<h3 style="margin-top:16px">Later on your list</h3><ul class="plain">{% for t in added %}<li>{{ t.deadline.title }}, {{ t.deadline.due_date.strftime('%d %b') }}</li>{% endfor %}</ul>{% endif %}
+  </section>
+</div>
+<script type="application/json" id="chart-data">{{ chart|tojson }}</script>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('plotly_js') }}"></script>
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+{% endblock %}

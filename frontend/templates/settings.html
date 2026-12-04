@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block page %}Settings{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Settings</h1><p>{{ g.student.full_name }} &middot; {{ g.student.email }}</p></div></div>
+<div class="halves">
+<section class="section"><div class="section-head"><h2>Reminders</h2></div>
+  <form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="form" value="reminders">
+    <div class="field"><label for="days">Remind me about tasks</label><select id="days" name="days">
+      {% for d in windows %}<option value="{{ d }}" {{ 'selected' if d == reminder_days }}>{{ 'on the due date' if d == 0 else d ~ ' day' ~ ('s' if d != 1 else '') ~ ' before' }}</option>{% endfor %}
+    </select></div>
+    <button type="submit">Save</button>
+  </form>
+  <p class="small muted" style="margin-top:12px">Reminders appear inside this application only. Email and phone notifications are not available.</p>
+</section>
+<section class="section"><div class="section-head"><h2>Change password</h2></div>
+  <form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="form" value="password">
+    <div class="field"><label for="current">Current password</label><input id="current" name="current" type="password" autocomplete="current-password" required></div>
+    <div class="field"><label for="new">New password (at least 10 characters)</label><input id="new" name="new" type="password" autocomplete="new-password" minlength="10" maxlength="72" required></div>
+    <div class="field"><label for="confirm">Repeat new password</label><input id="confirm" name="confirm" type="password" autocomplete="new-password" maxlength="72" required></div>
+    <button type="submit">Change password</button>
+  </form>
+</section>
+</div>
+{% endblock %}

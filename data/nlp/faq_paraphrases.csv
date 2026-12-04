@@ -1,0 +1,209 @@
+test_id,faq_id,question,author,split
+P001,1,what are the steps to sign up for classes this term,faq_agent,validation
+P002,1,I'm new here - how can I enrol in my subjects?,faq_agent,validation
+P003,1,where do i go to pick my courses for the semester,faq_agent,validation
+P004,3,how many credits am I allowed to take per term,faq_agent,validation
+P005,3,is there a limit on the course load,faq_agent,validation
+P006,3,whats the most hours i can enroll in,faq_agent,validation
+P007,5,"I forgot to register in time, is it still possible?",faq_agent,validation
+P008,5,can i still sign up after registration closed,faq_agent,validation
+P009,5,is late enrolment allowed,faq_agent,validation
+P010,9,"I didn't attend my final, what now?",faq_agent,validation
+P011,9,what if i was absent from the final examination,faq_agent,validation
+P012,9,consequences of skipping a final exam,faq_agent,validation
+P013,10,how do I request a makeup test,faq_agent,validation
+P014,10,"I was sick during the exam, can I sit it again?",faq_agent,validation
+P015,10,steps to get a replacement exam,faq_agent,validation
+P016,13,can i use a calculator in the test,faq_agent,validation
+P017,13,are we permitted to bring calculators,faq_agent,validation
+P018,13,is a scientific calculator ok in the exam,faq_agent,validation
+P019,17,where do I hand in a doctor's note,faq_agent,validation
+P020,17,"I was ill and missed lectures, how do I excuse it",faq_agent,validation
+P021,17,how to send a sick note for my absences,faq_agent,validation
+P022,21,what mark do I need to pass a subject,faq_agent,validation
+P023,21,lowest score that is not a fail,faq_agent,validation
+P024,21,passing grade for courses?,faq_agent,validation
+P025,24,"I think my final grade is wrong, how can I contest it",faq_agent,validation
+P026,24,how do i ask for my marks to be rechecked,faq_agent,validation
+P027,24,process to challenge a grade,faq_agent,validation
+P028,27,how do I set up an appointment with my adviser,faq_agent,validation
+P029,27,"I want to meet my academic advisor, how?",faq_agent,validation
+P030,27,scheduling time with the advisor,faq_agent,validation
+P031,32,where are course prereqs listed,faq_agent,validation
+P032,32,how do I know what I must pass before taking a class,faq_agent,validation
+P033,32,list of required previous courses,faq_agent,validation
+P034,37,last day to add or drop classes,faq_agent,validation
+P035,37,until when can I change my courses,faq_agent,validation
+P036,37,when does the add-drop period end,faq_agent,validation
+P037,39,does a W hurt my grade point average,faq_agent,validation
+P038,39,if I withdraw will my gpa go down,faq_agent,validation
+P039,39,effect of course withdrawal on GPA,faq_agent,validation
+P040,44,what's the process for applying to graduate,faq_agent,validation
+P041,44,how can I request my graduation,faq_agent,validation
+P042,44,"I finished my courses, how do I apply to graduate?",faq_agent,validation
+P043,48,can I take a semester off,faq_agent,validation
+P044,48,how to freeze my studies for one term,faq_agent,validation
+P045,48,is it possible to defer a semester,faq_agent,validation
+P046,2,when can we start enrolling,faq_agent,test
+P047,2,what date does sign up for classes begin,faq_agent,test
+P048,2,registration opening time?,faq_agent,test
+P049,4,"the class I want has no seats left, what can I do",faq_agent,test
+P050,4,the section is closed because it's full,faq_agent,test
+P051,4,how to get into a full course,faq_agent,test
+P052,8,when and where are the final exams announced,faq_agent,test
+P053,8,I need the timetable for my finals,faq_agent,test
+P054,8,where is the exams schedule posted,faq_agent,test
+P055,11,I have two finals at the same hour,faq_agent,test
+P056,11,"my exams overlap, what should I do",faq_agent,test
+P057,11,what if there is a clash between exam times,faq_agent,test
+P058,15,how many lectures can I miss before it becomes a problem,faq_agent,test
+P059,15,is there a required attendance percentage?,faq_agent,test
+P060,15,do I have to show up to most classes to pass,faq_agent,test
+P061,19,where can I see how many times I was absent,faq_agent,test
+P062,19,how do I view my attendance,faq_agent,test
+P063,19,can I look up my absences online,faq_agent,test
+P064,20,how do they compute the grade point average,faq_agent,test
+P065,20,explain how GPA works,faq_agent,test
+P066,20,what formula is used for my gpa,faq_agent,test
+P067,23,can i retake a class to get a better mark,faq_agent,test
+P068,23,is repeating a subject allowed to raise my score,faq_agent,test
+P069,23,"I got a D, may I take the course again?",faq_agent,test
+P070,26,who is my adviser,faq_agent,test
+P071,26,where can I learn which professor advises me,faq_agent,test
+P072,26,how to know my assigned academic advisor,faq_agent,test
+P073,31,can I skip the prerequisite and take the advanced course,faq_agent,test
+P074,31,"I haven't passed the pre-requisite, may I still enroll",faq_agent,test
+P075,31,is it possible to bypass a prerequisite,faq_agent,test
+P076,36,how can I remove a class from my schedule or add another,faq_agent,test
+P077,36,steps for adding and dropping subjects,faq_agent,test
+P078,36,I want to swap one course for another during add/drop,faq_agent,test
+P079,38,"it's past add drop, how do I quit a course",faq_agent,test
+P080,38,procedure for late course withdrawal,faq_agent,test
+P081,38,I want to withdraw from one class in the middle of the term,faq_agent,test
+P082,41,total credits needed to finish my degree,faq_agent,test
+P083,41,how many hours must I complete to get my diploma,faq_agent,test
+P084,41,what is the credit requirement for graduating,faq_agent,test
+P085,46,what is the punishment for cheating,faq_agent,test
+P086,46,what if someone cheats on a test,faq_agent,test
+P087,46,penalties for academic dishonesty during exams,faq_agent,test
+P088,49,I want to move to a different department,faq_agent,test
+P089,49,how can I switch my major to another department,faq_agent,test
+P090,49,what is needed for a departmental transfer,faq_agent,test
+P091,12,wat do i need to take with me into the exam room,faq_agent,validation
+P092,16,I've skipped too many classes. am I going to be kicked out of the course?,faq_agent,test
+P093,22,"my gpa dropped under the limit, what are the consequences",faq_agent,validation
+P094,25,"i got an I on my transcript, what is that",faq_agent,test
+P095,29,Does my adviser have to sign off on my courses before I enrol?,faq_agent,validation
+P096,40,"I need to drop the entire term, how do i do that",faq_agent,test
+P097,42,what cgpa do i need to be allowed to graduate,faq_agent,validation
+P098,45,who is eligible to start the capstone project,faq_agent,test
+P099,50,where do i send a formal grievance,faq_agent,validation
+P100,51,can i take subjects from next year's plan to fill my hours,faq_agent,validation
+P101,51,"registring advanced term courses early, allowed?",faq_agent,validation
+P102,52,can i just enrol through the portal on my own without seeing my adviser,faq_agent,test
+P103,52,eligibility for self registration online,faq_agent,test
+P104,54,"if i drop one class i'll only have 6 hours, is that ok",faq_agent,validation
+P105,54,dropping under the minimum hours,faq_agent,validation
+P106,55,"I enrolled in a course and its prereq together, can i remove just the prereq?",faq_agent,test
+P107,55,drop only the requirement course but stay in the next one,faq_agent,test
+P108,57,how many marks is the final worth compared to coursework,faq_agent,validation
+P109,57,grade weighting??,faq_agent,validation
+P110,57,Could you tell me the distribution of the 100 marks across the semester assessments?,faq_agent,validation
+P111,58,when do we get our 7th week grades,faq_agent,test
+P112,58,seven week results out when,faq_agent,test
+P113,59,am i allowed to look at my corrected final paper,faq_agent,validation
+P114,59,can i review my answer sheet after marking,faq_agent,validation
+P115,60,"my phone rang in the middle of the exam, what will they do",faq_agent,test
+P116,60,talking during a test consequences,faq_agent,test
+P117,61,what if my friend takes the exam in my place,faq_agent,validation
+P118,61,punishment for exam impersonation,faq_agent,validation
+P119,62,what happens to a student who shouts at the proctor,faq_agent,test
+P120,62,being rude to an exam supervisor,faq_agent,test
+P121,63,what date do fall 2026 finals begin,faq_agent,validation
+P122,63,january finals start date??,faq_agent,validation
+P123,65,if my absence has a medical excuse does it still add to my limit,faq_agent,test
+P124,65,do sick days count agianst me,faq_agent,test
+P125,66,"I play for the national team and will miss classes for a championship, is that excused",faq_agent,validation
+P126,67,"i went to an outside hospital, will the college take that report",faq_agent,test
+P127,67,is a private doctor's certificate valid for absence,faq_agent,test
+P128,70,how many points is a B+ worth,faq_agent,validation
+P129,70,grade point table pls,faq_agent,validation
+P130,70,What numerical value does each letter grade carry in the Computing college?,faq_agent,validation
+P131,71,what score gets me an A,faq_agent,test
+P132,71,marks range for C+,faq_agent,test
+P133,72,"term gpa vs cumulative gpa, whats the difference",faq_agent,validation
+P134,73,will an F pull down my cgpa,faq_agent,test
+P135,73,is a fail included in the average,faq_agent,test
+P136,74,"i retook a subject and failed it again, now what",faq_agent,validation
+P137,75,can i retake a course from two years ago to boost my grade,faq_agent,test
+P138,75,time limit for improving a subject,faq_agent,test
+P139,76,what gpa counts as very good,faq_agent,validation
+P140,76,gpa needed for an excellent rating,faq_agent,validation
+P141,77,"theres a W next to my course, what does it stand for",faq_agent,test
+P142,78,"what is auditing a course, does it give me credit",faq_agent,validation
+P143,80,what does underachieving student mean at the academy,faq_agent,test
+P144,80,"i have less than half the hours i should, what list is that",faq_agent,test
+P145,81,how many terms in a row can i be on probation,faq_agent,validation
+P146,81,max probation semesters?,faq_agent,validation
+P147,82,can they expel me for bad grades,faq_agent,test
+P148,83,will employers see probation written on my transcript,faq_agent,validation
+P149,84,how do i get removed from the underachievers list,faq_agent,test
+P150,87,how many years max can i take to finish my bachelor,faq_agent,validation
+P151,87,"i've been studying for a very long time, is there a cut off",faq_agent,validation
+P152,88,requirements for an honors degree,faq_agent,test
+P153,88,what do i need for graduation with distinction,faq_agent,test
+P154,89,"i already graduated, can i retake courses to raise my gpa",faq_agent,validation
+P155,90,what's the minimum share of the degree i have to study here and not elsewhere,faq_agent,test
+P156,91,"im a senior, can i take 21 hours",faq_agent,validation
+P157,95,what do i need before data structures,faq_agent,test
+P158,95,prereq of CCS2401?,faq_agent,test
+P159,94,what must i finish to take project 1,faq_agent,validation
+P160,97,what is the advisor actually for,faq_agent,test
+P161,97,In which matters can an academic adviser assist me?,faq_agent,test
+P162,100,"i feel sick at uni, is there a doctor",faq_agent,validation
+P163,100,campus medical services,faq_agent,validation
+P164,101,does smart village branch have a libary,faq_agent,test
+P165,102,which societies can i join,faq_agent,validation
+P166,102,is there IEEE here,faq_agent,validation
+P167,104,do you have dorms for students,faq_agent,test
+P168,104,is living on campus mandatory,faq_agent,test
+P169,105,is there an induction day for freshers,faq_agent,validation
+P170,114,what happens if someone is caught smoking in the corridor,faq_agent,test
+P171,115,"i think my punishment is too harsh, can i challenge it",faq_agent,validation
+P172,117,reasons a student can be permanently kicked out,faq_agent,test
+P173,122,what does one credit hr mean,faq_agent,validation
+P174,123,whats the least hours i can take this term,faq_agent,test
+P175,123,minimum load??,faq_agent,test
+P176,124,summer term max subjects,faq_agent,validation
+P177,124,can i do 3 courses in summer,faq_agent,validation
+P178,125,"my gpa is 3.4, can i add one more subject than usual",faq_agent,test
+P179,126,"am i a junior or sophomore, how is it decided",faq_agent,validation
+P180,129,what does being force withdrawn mean,faq_agent,test
+P181,130,"i want to quit the university completely, what is the procedure",faq_agent,validation
+P182,130,getting my clearance letter to discontinue studying,faq_agent,validation
+P183,131,"I paused my studies last year, how do i rejoin",faq_agent,test
+P184,132,if i neither register nor postpone am i counted as a dropout,faq_agent,validation
+P185,134,which month does the spring term usually start,faq_agent,test
+P186,136,where can i find the uni calendar with important dates,faq_agent,validation
+P187,137,what was the first day of classes in fall 2026,faq_agent,test
+P188,138,which day did smart village students with over 102 hours register in september 2026,faq_agent,validation
+P189,146,list the professional trainings in the CS plan,faq_agent,test
+P190,147,will the college help me get a summer internship,faq_agent,validation
+P191,148,where have CCIT students interned before,faq_agent,test
+P192,153,how do they grade the capstone,faq_agent,validation
+P193,154,can i take project 2 without finishing project 1,faq_agent,test
+P194,155,who adds the grad project to my schedule,faq_agent,validation
+P195,159,fees due date each semester,faq_agent,test
+P196,159,can i attend lectures before paying,faq_agent,test
+P197,160,"where do i pay my fees, is online ok",faq_agent,validation
+P198,160,paying tution at the bank,faq_agent,validation
+P199,161,"why are my fees different from my friend's, how are they calculated",faq_agent,test
+P200,162,"my family cant afford the fees, is there any help",faq_agent,validation
+P201,163,what gpa keeps my social support discount,faq_agent,test
+P202,165,can i study one semester abroad and count the hours,faq_agent,validation
+P203,166,"I studied a year elsewhere, will those courses count here",faq_agent,test
+P204,171,whats included in a transcript,faq_agent,validation
+P205,172,how do i check my transcript online,faq_agent,test
+P206,173,"im an alumnus and need a copy of my certificate, how",faq_agent,validation
+P207,175,how to get the e badge after graduating,faq_agent,test
+P208,176,would a cheating penalty show up on my transcript,faq_agent,validation

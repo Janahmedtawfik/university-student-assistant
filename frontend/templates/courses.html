@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block page %}My Courses{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>My courses</h1><p>{{ current|length }} this semester, {{ passed|length }} passed. {{ g.student.registration_status }}.</p></div></div>
+<section class="section"><div class="section-head"><h2>This semester</h2></div>
+  {% if current %}<ul class="rows">{% for r in current %}{% set course = catalogue.get(r.course_code) %}<li style="display:block"><strong>{{ r.course_name }}</strong> <span class="muted">{{ r.course_code }} &middot; {{ r.credit_hours }} hours</span>
+    {% if course %}<p class="muted">{{ course.course_description }}</p><p class="small">Prerequisites: {% if course.prerequisites %}{% for p in course.prerequisites %}{{ catalogue[p].course_name }}{{ ', ' if not loop.last }}{% endfor %}{% else %}none recorded{% endif %}</p>{% endif %}</li>{% endfor %}</ul>
+  {% else %}<div class="empty">You are not registered in any course.</div>{% endif %}
+</section>
+<section class="section"><div class="section-head"><h2>Open to you by prerequisites</h2><span class="small muted">From the synthetic catalogue; actual offering depends on the department.</span></div>
+  {% if open_courses %}<div class="table-wrap"><table class="stack"><thead><tr><th>Code</th><th>Course</th><th>Hours</th></tr></thead><tbody>
+  {% for c in open_courses %}<tr><td data-label="Code">{{ c.course_code }}</td><td data-label="Course">{{ c.course_name }}</td><td data-label="Hours">{{ c.credit_hours }}</td></tr>{% endfor %}
+  </tbody></table></div>{% else %}<div class="empty">No further course has all prerequisites met.</div>{% endif %}
+</section>
+<section class="section"><div class="section-head"><h2>Passed</h2></div>
+  {% if passed %}<div class="table-wrap"><table class="stack"><thead><tr><th>Code</th><th>Course</th><th>Hours</th><th>Semester</th><th>Grade</th></tr></thead><tbody>
+  {% for r in passed %}<tr><td data-label="Code">{{ r.course_code }}</td><td data-label="Course">{{ r.course_name }}</td><td data-label="Hours">{{ r.credit_hours }}</td><td data-label="Semester">{{ semester_name(r.semester_id) }}</td><td data-label="Grade">{{ r.grade }}</td></tr>{% endfor %}
+  </tbody></table></div>{% else %}<div class="empty">No passed course yet.</div>{% endif %}
+</section>
+{% endblock %}

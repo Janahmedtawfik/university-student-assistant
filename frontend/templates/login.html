@@ -1,0 +1,33 @@
+{% extends "head.html" %}
+{% block title %}Log in - University Student Assistant{% endblock %}
+{% block body %}
+<div class="login-page">
+  <div class="login-aside">
+    <div>
+      <h1>University Student Assistant</h1>
+      <p>Your academic overview, GPA history, deadlines and university questions in one place.</p>
+    </div>
+    <p class="small">Student project using synthetic demonstration records. It is not connected to any real university system.</p>
+  </div>
+  <main class="login-main">
+    <div class="login-box">
+      <h2>Log in</h2>
+      {% for message in get_flashed_messages() %}<div class="notice" role="status">{{ message }}</div>{% endfor %}
+      {% if error %}<div class="notice danger" role="alert">{{ error }}</div>{% endif %}
+      <form method="post" action="{{ url_for('login') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <div class="field">
+          <label for="reg">Registration number</label>
+          <input id="reg" name="registration_number" inputmode="numeric" autocomplete="username" maxlength="20" value="{{ reg or '' }}" required autofocus>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" maxlength="200" required>
+        </div>
+        <button type="submit">Log in</button>
+      </form>
+      <p class="small muted" style="margin-top:16px">Demonstration accounts are created on first start. See the README for where to find the passwords.</p>
+    </div>
+  </main>
+</div>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block page %}Academic Records{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Academic records</h1><p>{{ progress.completed }} of {{ progress.total }} credit hours completed.</p></div></div>
+{% if current %}
+<section class="section"><div class="section-head"><h2>In progress</h2></div>
+<div class="table-wrap"><table class="stack"><thead><tr><th>Code</th><th>Course</th><th>Hours</th><th>Category</th></tr></thead><tbody>
+{% for c in current %}<tr><td data-label="Code">{{ c.course_code }}</td><td data-label="Course">{{ c.course_name }}</td><td data-label="Hours">{{ c.credit_hours }}</td><td data-label="Category">{{ c.category }}</td></tr>{% endfor %}
+</tbody></table></div></section>
+{% endif %}
+{% for semester, rows in terms %}
+<section class="section">
+  <div class="section-head"><h2>{{ semester.semester_name }}</h2>
+    <span class="muted num">Semester GPA {{ '%.2f'|format(semester.semester_gpa) }} &middot; Cumulative {{ '%.2f'|format(semester.cumulative_gpa) }} &middot; {{ semester.semester_credit_hours }} graded hours</span></div>
+  <div class="table-wrap"><table class="stack"><thead><tr><th>Code</th><th>Course</th><th>Hours</th><th>Grade</th><th>Points</th><th>Result</th></tr></thead><tbody>
+  {% for c in rows %}<tr><td data-label="Code">{{ c.course_code }}</td><td data-label="Course">{{ c.course_name }}</td><td data-label="Hours">{{ c.credit_hours }}</td><td data-label="Grade">{{ c.grade }}</td><td data-label="Points">{{ '%.2f'|format(c.grade_points) if c.grade_points is not none else '-' }}</td><td data-label="Result">{{ c.course_status|replace('_', ' ') }}</td></tr>{% endfor %}
+  </tbody></table></div>
+</section>
+{% else %}
+<div class="empty" style="margin-top:24px">No completed semester is recorded yet.</div>
+{% endfor %}
+{% endblock %}

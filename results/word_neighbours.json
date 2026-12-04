@@ -1,0 +1,50 @@
+{
+  "exam": [
+    "classroom",
+    "students",
+    "homework",
+    "student",
+    "2026",
+    "teacher"
+  ],
+  "course": [
+    "yaw",
+    "progress",
+    "courses",
+    "student",
+    "approach",
+    "previous"
+  ],
+  "register": [
+    "write",
+    "ascii",
+    "typed",
+    "read",
+    "record",
+    "file"
+  ],
+  "fee": [
+    "paid",
+    "payment",
+    "credit",
+    "funds",
+    "levied",
+    "loan"
+  ],
+  "grade": [
+    "gpa",
+    "laude",
+    "summa",
+    "degree",
+    "honours",
+    "grades"
+  ],
+  "advisor": [
+    "senior",
+    "officer",
+    "advice",
+    "administrator",
+    "advises",
+    "presides"
+  ]
+}

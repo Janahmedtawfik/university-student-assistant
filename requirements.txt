@@ -1,0 +1,11 @@
+Flask>=3.0,<4
+bcrypt>=4.1
+plotly>=5.20
+python-dotenv>=1.0
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+scipy>=1.11
+matplotlib>=3.8
+nltk>=3.8
+pytest>=8

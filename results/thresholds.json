@@ -1,0 +1,8 @@
+{
+  "baseline": 0.59,
+  "improved": 0.23,
+  "word vectors": 0.72,
+  "hybrid, vectors 0.2": 0.31,
+  "hybrid, vectors 0.4": 0.42,
+  "intent": 0.15
+}

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% from "macros.html" import task_row with context %}
+{% block page %}Deadlines{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Deadlines</h1><p>{{ counts.overdue }} overdue &middot; {{ counts.today }} due today &middot; {{ counts.soon }} in the next 7 days &middot; {{ counts.upcoming }} later &middot; {{ counts.completed }} completed</p></div></div>
+<nav class="tabs" aria-label="Deadline views">
+  {% for key, label in [('open', 'Open'), ('overdue', 'Overdue'), ('completed', 'Completed'), ('all', 'All')] %}
+  <a href="{{ url_for('deadlines', view=key, course=course, type=kind, sort=order) }}" {% if view == key %}aria-current="true"{% endif %}>{{ label }}</a>
+  {% endfor %}
+</nav>
+<form class="inline-form field" method="get">
+  <input type="hidden" name="view" value="{{ view }}">
+  <div><label for="course">Course</label><select id="course" name="course"><option value="">All courses</option>{% for c in course_codes %}<option {{ 'selected' if c == course }}>{{ c }}</option>{% endfor %}</select></div>
+  <div><label for="type">Type</label><select id="type" name="type"><option value="">All types</option>{% for t in types %}<option value="{{ t }}" {{ 'selected' if t == kind }}>{{ t|capitalize }}</option>{% endfor %}</select></div>
+  <div><label for="sort">Sort by</label><select id="sort" name="sort"><option value="date">Due date</option><option value="priority" {{ 'selected' if order == 'priority' }}>Priority</option></select></div>
+  <button type="submit" class="secondary">Apply</button>
+</form>
+{% for label, bucket, tasks in groups %}
+<section class="section"><div class="section-head"><h2>{{ label }}</h2><span class="muted">{{ tasks|length }}</span></div>
+  <ul class="rows">{% for task in tasks %}{{ task_row(task, request.full_path.rstrip('?'), True) }}{% endfor %}</ul></section>
+{% else %}
+<div class="empty">Nothing matches this view.</div>
+{% endfor %}
+{% endblock %}

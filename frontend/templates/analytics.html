@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block page %}GPA Analytics{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>GPA analytics</h1><p>{% if summary %}Recent semester results are {{ trend.direction }}. Best: {{ summary.best.semester_name }} ({{ '%.2f'|format(summary.best.semester_gpa) }}). Lowest: {{ summary.worst.semester_name }} ({{ '%.2f'|format(summary.worst.semester_gpa) }}).{% else %}No completed semester yet.{% endif %}</p></div></div>
+{% if summary %}
+<section class="section"><div class="section-head"><h2>GPA progression</h2></div>
+  <div class="chart" id="gpa-chart" role="img" aria-label="Semester and cumulative GPA by semester. Values are listed in Academic Records."></div></section>
+<div class="halves">
+  <section class="section"><div class="section-head"><h2>Credit hours per semester</h2></div><div class="chart" id="hours-chart" role="img" aria-label="Graded credit hours per semester"></div></section>
+  <section class="section"><div class="section-head"><h2>GPA by course category</h2></div>
+    <div class="table-wrap"><table><thead><tr><th>Category</th><th>GPA</th><th>Hours</th></tr></thead><tbody>
+    {% for row in categories %}<tr><td>{{ row.category }}</td><td>{{ '%.2f'|format(row.gpa) }}</td><td>{{ row.credit_hours }}</td></tr>{% endfor %}
+    </tbody></table></div></section>
+</div>
+<section class="section"><div class="section-head"><h2>Courses with the most room to improve</h2></div>
+  {% if weak %}<div class="table-wrap"><table class="stack"><thead><tr><th>Course</th><th>Grade</th><th>Hours</th><th>Semester</th><th>GPA change with B+</th><th>Repeat</th></tr></thead><tbody>
+  {% for c in weak %}<tr><td data-label="Course">{{ c.course_name }}</td><td data-label="Grade">{{ c.grade }}</td><td data-label="Hours">{{ c.credit_hours }}</td><td data-label="Semester">{{ c.semester }}</td><td data-label="GPA change with B+">{{ '%+.2f'|format(c.gain) }}</td><td data-label="Repeat">{{ c.repeat_note }}</td></tr>{% endfor %}
+  </tbody></table></div>{% else %}<div class="empty">No counted course is below B-.</div>{% endif %}
+</section>
+<div class="halves">
+  <section class="section"><div class="section-head"><h2>Strongest courses</h2></div>
+    <ul class="rows">{% for c in best %}<li><span>{{ c.course_name }}</span><span class="tag ok">{{ c.grade }}</span></li>{% endfor %}</ul></section>
+  <section class="section"><div class="section-head"><h2>Recommendations</h2></div>
+    <ul class="rows">{% for a in advice %}<li style="display:block"><strong>{{ a.title }}</strong><p class="muted">{{ a.reason }}</p></li>{% else %}<li>No specific weak point found.</li>{% endfor %}</ul></section>
+</div>
+{% endif %}
+<section class="section" aria-labelledby="whatif-title">
+  <div class="section-head"><h2 id="whatif-title">What-if calculator</h2><span class="muted small">{{ policy.name }}{{ '' if policy.verified else ' (unverified: results are estimates)' }}</span></div>
+  {% if options %}
+  <form id="whatif" data-endpoint="{{ url_for('what_if') }}" data-token="{{ csrf_token() }}">
+    <div id="scenario">
+      <div class="inline-form field scenario-row">
+        <div><label>Course<select class="course">{% for r in options %}<option value="{{ r.course_code }}" {{ 'selected' if weak and r.course_code == weak[0].course_code }}>{{ r.course_name }} ({{ r.grade or 'in progress' }})</option>{% endfor %}</select></label></div>
+        <div><label>New grade<select class="grade">{% for g_ in grades %}<option {{ 'selected' if g_ == 'B+' }}>{{ g_ }}</option>{% endfor %}</select></label></div>
+      </div>
+    </div>
+    <button type="button" class="secondary" id="add-row">Add another course</button>
+    <button type="submit">Calculate</button>
+  </form>
+  <div id="whatif-result" aria-live="polite" style="margin-top:16px"></div>
+  {% else %}<div class="empty">There are no courses to build a scenario from.</div>{% endif %}
+</section>
+<details class="section"><summary>Grading policy used</summary><p class="muted">{{ policy.note }}</p>
+  <p class="small num">{% for g_, p in policy.grade_points.items() %}{{ g_ }} = {{ '%.2f'|format(p) }}{{ '; ' if not loop.last }}{% endfor %}</p></details>
+<script type="application/json" id="chart-data">{{ chart|tojson }}</script>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('plotly_js') }}"></script>
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+{% endblock %}

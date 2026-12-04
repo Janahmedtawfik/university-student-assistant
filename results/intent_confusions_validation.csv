@@ -1,0 +1,5 @@
+action,predicted,count
+best_courses,general_faq,1
+credits_remaining,program_progress,1
+general_faq,course_prerequisites,1
+semester_gpa,previous_semester_gpa,1

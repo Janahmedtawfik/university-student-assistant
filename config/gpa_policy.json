@@ -1,0 +1,18 @@
+{
+  "name": "Demonstration policy",
+  "verified": false,
+  "note": "The letter-grade points, 0 to 4.0 scale, credit-hour weighting, pass mark D, the B+ cap on repeating a failed course and the limit of 5 improvement repeats were read in published AASTMT regulations (see docs/KNOWLEDGE_SOURCES.md). That a repeated grade replaces the old one in the cumulative GPA is an assumption, and the department has not confirmed any of this for a particular student. Confirm with the registrar before relying on a result.",
+  "scale_max": 4.0,
+  "grade_points": {
+    "A+": 4.0, "A": 3.83, "A-": 3.66, "B+": 3.33, "B": 3.0, "B-": 2.66,
+    "C+": 2.33, "C": 2.0, "C-": 1.66, "D+": 1.33, "D": 1.0, "F": 0.0
+  },
+  "lowest_passing_grade": "D",
+  "conditional_pass_grades": ["C-", "D+", "D"],
+  "repeat_mode": "replace",
+  "failed_repeat_max_grade": "B+",
+  "max_improvement_repeats": 5,
+  "probation_below": 2.0,
+  "normal_max_credit_hours": 18,
+  "probation_max_credit_hours": 12
+}

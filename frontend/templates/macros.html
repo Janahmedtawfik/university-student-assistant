@@ -1,0 +1,21 @@
+{% macro task_row(task, next_url, show_details=False) %}
+<li>
+  <div>
+    <strong>{{ task.deadline.title }}</strong>
+    <div class="small muted">
+      {{ task.deadline.deadline_type|capitalize }}{% if task.deadline.course_code %} &middot; {{ task.deadline.course_code }}{% endif %}
+      &middot; {{ task.deadline.due_date.strftime('%d %b %Y') }}
+    </div>
+    <span class="tag {{ task.bucket }}">{{ 'completed' if task.completed else task.when }}</span>
+    {% if task.deadline.priority == 'high' and not task.completed %}<span class="tag high">high priority</span>{% endif %}
+    {% if show_details %}<details><summary class="small">Details</summary><p>{{ task.deadline.description }}</p>
+      <p class="small muted">Priority: {{ task.deadline.priority }}</p></details>{% endif %}
+  </div>
+  <form method="post" action="{{ url_for('set_task', deadline_id=task.deadline.deadline_id) }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <input type="hidden" name="next" value="{{ next_url }}">
+    <input type="hidden" name="completed" value="{{ '0' if task.completed else '1' }}">
+    <button class="secondary" type="submit" aria-label="{{ 'Reopen' if task.completed else 'Mark completed' }}: {{ task.deadline.title }}">{{ 'Reopen' if task.completed else 'Mark completed' }}</button>
+  </form>
+</li>
+{% endmacro %}

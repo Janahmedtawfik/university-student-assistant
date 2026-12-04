@@ -1,0 +1,50 @@
+course_code,course_name,credit_hours,department,prerequisites,course_description
+CS100,Introduction to Computing,3,Computer Science,,Synthetic demonstration course covering the main topics of Introduction to Computing.
+CS101,Programming I,3,Computer Science,,Synthetic demonstration course covering the main topics of Programming I.
+MA101,Mathematics I,3,Mathematics,,Synthetic demonstration course covering the main topics of Mathematics I.
+PH101,Physics I,3,Physics,,Synthetic demonstration course covering the main topics of Physics I.
+HU101,English Communication,3,Humanities,,Synthetic demonstration course covering the main topics of English Communication.
+CS102,Programming II,3,Computer Science,CS101,Synthetic demonstration course covering the main topics of Programming II.
+MA102,Mathematics II,3,Mathematics,MA101,Synthetic demonstration course covering the main topics of Mathematics II.
+MA103,Discrete Mathematics,3,Mathematics,MA101,Synthetic demonstration course covering the main topics of Discrete Mathematics.
+PH102,Physics II,3,Physics,PH101,Synthetic demonstration course covering the main topics of Physics II.
+HU102,Technical Writing,3,Humanities,HU101,Synthetic demonstration course covering the main topics of Technical Writing.
+HU103,Study and Research Skills,2,Humanities,,Synthetic demonstration course covering the main topics of Study and Research Skills.
+CS201,Data Structures,3,Computer Science,CS102,Synthetic demonstration course covering the main topics of Data Structures.
+CS202,Digital Logic Design,3,Computer Science,PH101,Synthetic demonstration course covering the main topics of Digital Logic Design.
+CS203,Object-Oriented Programming,3,Computer Science,CS102,Synthetic demonstration course covering the main topics of Object-Oriented Programming.
+CS204,Computer Organization,3,Computer Science,CS202,Synthetic demonstration course covering the main topics of Computer Organization.
+CS205,Database Systems,3,Computer Science,CS102,Synthetic demonstration course covering the main topics of Database Systems.
+MA201,Linear Algebra,3,Mathematics,MA101,Synthetic demonstration course covering the main topics of Linear Algebra.
+MA202,Differential Equations,3,Mathematics,MA102,Synthetic demonstration course covering the main topics of Differential Equations.
+ST201,Statistics,3,Mathematics,MA102,Synthetic demonstration course covering the main topics of Statistics.
+HU201,Professional Ethics,3,Humanities,,Synthetic demonstration course covering the main topics of Professional Ethics.
+HU202,Introduction to Economics,3,Humanities,,Synthetic demonstration course covering the main topics of Introduction to Economics.
+CS301,Algorithms,3,Computer Science,CS201;MA103,Synthetic demonstration course covering the main topics of Algorithms.
+CS302,Software Engineering,3,Computer Science,CS203,Synthetic demonstration course covering the main topics of Software Engineering.
+CS303,Operating Systems,3,Computer Science,CS201;CS204,Synthetic demonstration course covering the main topics of Operating Systems.
+CS304,Computer Networks,3,Computer Science,CS204,Synthetic demonstration course covering the main topics of Computer Networks.
+CS305,Theory of Computation,3,Computer Science,MA103,Synthetic demonstration course covering the main topics of Theory of Computation.
+CS306,Web Development,3,Computer Science,CS203;CS205,Synthetic demonstration course covering the main topics of Web Development.
+CS307,Human-Computer Interaction,3,Computer Science,CS102,Synthetic demonstration course covering the main topics of Human-Computer Interaction.
+CS308,Artificial Intelligence,3,Computer Science,CS201;ST201,Synthetic demonstration course covering the main topics of Artificial Intelligence.
+CS309,Computer Architecture,3,Computer Science,CS204,Synthetic demonstration course covering the main topics of Computer Architecture.
+MA301,Numerical Methods,3,Mathematics,MA201,Synthetic demonstration course covering the main topics of Numerical Methods.
+MA302,Operations Research,3,Mathematics,MA201,Synthetic demonstration course covering the main topics of Operations Research.
+HU301,Project Management,3,Humanities,HU102,Synthetic demonstration course covering the main topics of Project Management.
+CS401,Machine Learning,3,Computer Science,CS308;MA201,Synthetic demonstration course covering the main topics of Machine Learning.
+CS402,Natural Language Processing,3,Computer Science,CS308,Synthetic demonstration course covering the main topics of Natural Language Processing.
+CS403,Compiler Design,3,Computer Science,CS301;CS305,Synthetic demonstration course covering the main topics of Compiler Design.
+CS404,Information Security,3,Computer Science,CS304,Synthetic demonstration course covering the main topics of Information Security.
+CS405,Distributed Systems,3,Computer Science,CS303;CS304,Synthetic demonstration course covering the main topics of Distributed Systems.
+CS406,Cloud Computing,3,Computer Science,CS304,Synthetic demonstration course covering the main topics of Cloud Computing.
+CS407,Mobile Application Development,3,Computer Science,CS203,Synthetic demonstration course covering the main topics of Mobile Application Development.
+CS408,Computer Graphics,3,Computer Science,CS201;MA201,Synthetic demonstration course covering the main topics of Computer Graphics.
+CS409,Data Mining,3,Computer Science,CS205;ST201,Synthetic demonstration course covering the main topics of Data Mining.
+CS410,Software Testing,3,Computer Science,CS302,Synthetic demonstration course covering the main topics of Software Testing.
+CS411,Advanced Databases,3,Computer Science,CS205;CS201,Synthetic demonstration course covering the main topics of Advanced Databases.
+CS412,Computer Vision,3,Computer Science,CS308;MA201,Synthetic demonstration course covering the main topics of Computer Vision.
+CS413,Parallel Programming,3,Computer Science,CS303,Synthetic demonstration course covering the main topics of Parallel Programming.
+CS414,Embedded Systems,3,Computer Science,CS309,Synthetic demonstration course covering the main topics of Embedded Systems.
+CS491,Graduation Project I,3,Computer Science,CS302;CS301,Synthetic demonstration course covering the main topics of Graduation Project I.
+CS492,Graduation Project II,4,Computer Science,CS491,Synthetic demonstration course covering the main topics of Graduation Project II.

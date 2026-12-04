@@ -1,0 +1,110 @@
+deadline_id,registration_number,title,description,course_code,deadline_type,due_date,status,priority
+D0001,123456,Machine Learning homework,Demonstration assignment task: Machine Learning homework.,CS401,assignment,2026-11-24,completed,medium
+D0002,123456,Graduation Project I problem set,Demonstration assignment task: Graduation Project I problem set.,CS491,assignment,2026-11-30,pending,high
+D0003,123456,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0004,123456,Software Testing lab report,Demonstration assignment task: Software Testing lab report.,CS410,assignment,2026-12-05,pending,medium
+D0005,123456,Data Mining written assignment,Demonstration assignment task: Data Mining written assignment.,CS409,assignment,2026-12-06,pending,high
+D0006,123456,Distributed Systems project milestone,Demonstration project task: Distributed Systems project milestone.,CS405,project,2026-12-07,pending,high
+D0007,123456,Graduation Project I quiz,Demonstration exam task: Graduation Project I quiz.,CS491,exam,2026-12-10,pending,high
+D0008,123456,Spring 2027 course registration,Demonstration registration task: Spring 2027 course registration.,,registration,2026-12-22,pending,high
+D0009,123456,Machine Learning final exam,Demonstration exam task: Machine Learning final exam.,CS401,exam,2027-01-07,pending,high
+D0010,123456,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0011,295761,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0012,295761,Computer Graphics quiz,Demonstration exam task: Computer Graphics quiz.,CS408,exam,2026-12-10,pending,high
+D0013,295761,Spring 2027 course registration,Demonstration registration task: Spring 2027 course registration.,,registration,2026-12-22,pending,high
+D0014,295761,Software Testing final exam,Demonstration exam task: Software Testing final exam.,CS410,exam,2027-01-07,pending,high
+D0015,295761,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0016,264259,Technical Writing homework,Demonstration assignment task: Technical Writing homework.,HU102,assignment,2026-11-24,completed,medium
+D0017,264259,Programming II problem set,Demonstration assignment task: Programming II problem set.,CS102,assignment,2026-11-30,pending,high
+D0018,264259,Mathematics I project milestone,Demonstration project task: Mathematics I project milestone.,MA101,project,2026-12-07,pending,high
+D0019,264259,Digital Logic Design quiz,Demonstration exam task: Digital Logic Design quiz.,CS202,exam,2026-12-10,pending,high
+D0020,264259,Spring 2027 course registration,Demonstration registration task: Spring 2027 course registration.,,registration,2026-12-22,pending,high
+D0021,264259,Mathematics I final exam,Demonstration exam task: Mathematics I final exam.,MA101,exam,2027-01-07,pending,high
+D0022,201026,Professional Ethics lab report,Demonstration assignment task: Professional Ethics lab report.,HU201,assignment,2026-12-05,pending,medium
+D0023,201026,Object-Oriented Programming project milestone,Demonstration project task: Object-Oriented Programming project milestone.,CS203,project,2026-12-07,pending,high
+D0024,201026,Professional Ethics quiz,Demonstration exam task: Professional Ethics quiz.,HU201,exam,2026-12-10,pending,high
+D0025,201026,Spring 2027 course registration,Demonstration registration task: Spring 2027 course registration.,,registration,2026-12-22,pending,high
+D0026,201026,Object-Oriented Programming final exam,Demonstration exam task: Object-Oriented Programming final exam.,CS203,exam,2027-01-07,pending,high
+D0027,246224,Human-Computer Interaction homework,Demonstration assignment task: Human-Computer Interaction homework.,CS307,assignment,2026-11-24,completed,medium
+D0028,246224,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0029,246224,Human-Computer Interaction lab report,Demonstration assignment task: Human-Computer Interaction lab report.,CS307,assignment,2026-12-05,pending,medium
+D0030,246224,Computer Organization project milestone,Demonstration project task: Computer Organization project milestone.,CS204,project,2026-12-07,pending,high
+D0031,246224,Theory of Computation final exam,Demonstration exam task: Theory of Computation final exam.,CS305,exam,2027-01-07,pending,high
+D0032,246224,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0033,210857,Project Management homework,Demonstration assignment task: Project Management homework.,HU301,assignment,2026-11-24,completed,medium
+D0034,210857,Human-Computer Interaction problem set,Demonstration assignment task: Human-Computer Interaction problem set.,CS307,assignment,2026-11-30,pending,high
+D0035,210857,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0036,210857,Computer Organization project milestone,Demonstration project task: Computer Organization project milestone.,CS204,project,2026-12-07,pending,high
+D0037,210857,Algorithms quiz,Demonstration exam task: Algorithms quiz.,CS301,exam,2026-12-10,pending,high
+D0038,210857,Computer Organization final exam,Demonstration exam task: Computer Organization final exam.,CS204,exam,2027-01-07,pending,high
+D0039,210857,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0040,222595,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0041,222595,Cloud Computing lab report,Demonstration assignment task: Cloud Computing lab report.,CS406,assignment,2026-12-05,pending,medium
+D0042,222595,Machine Learning project milestone,Demonstration project task: Machine Learning project milestone.,CS401,project,2026-12-07,pending,high
+D0043,222595,Machine Learning final exam,Demonstration exam task: Machine Learning final exam.,CS401,exam,2027-01-07,pending,high
+D0044,222595,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0045,213120,Linear Algebra homework,Demonstration assignment task: Linear Algebra homework.,MA201,assignment,2026-11-24,completed,medium
+D0046,213120,Linear Algebra problem set,Demonstration assignment task: Linear Algebra problem set.,MA201,assignment,2026-11-30,pending,high
+D0047,213120,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0048,213120,Professional Ethics lab report,Demonstration assignment task: Professional Ethics lab report.,HU201,assignment,2026-12-05,pending,medium
+D0049,213120,Linear Algebra project milestone,Demonstration project task: Linear Algebra project milestone.,MA201,project,2026-12-07,pending,high
+D0050,269200,Human-Computer Interaction homework,Demonstration assignment task: Human-Computer Interaction homework.,CS307,assignment,2026-11-24,completed,medium
+D0051,269200,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0052,269200,Theory of Computation lab report,Demonstration assignment task: Theory of Computation lab report.,CS305,assignment,2026-12-05,pending,medium
+D0053,269200,Human-Computer Interaction project milestone,Demonstration project task: Human-Computer Interaction project milestone.,CS307,project,2026-12-07,pending,high
+D0054,269200,Theory of Computation quiz,Demonstration exam task: Theory of Computation quiz.,CS305,exam,2026-12-10,pending,high
+D0055,269200,Spring 2027 course registration,Demonstration registration task: Spring 2027 course registration.,,registration,2026-12-22,pending,high
+D0056,269200,Numerical Methods final exam,Demonstration exam task: Numerical Methods final exam.,MA301,exam,2027-01-07,pending,high
+D0057,273434,Human-Computer Interaction homework,Demonstration assignment task: Human-Computer Interaction homework.,CS307,assignment,2026-11-24,completed,medium
+D0058,273434,Human-Computer Interaction problem set,Demonstration assignment task: Human-Computer Interaction problem set.,CS307,assignment,2026-11-30,pending,high
+D0059,273434,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0060,273434,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0061,226700,Object-Oriented Programming homework,Demonstration assignment task: Object-Oriented Programming homework.,CS203,assignment,2026-11-24,completed,medium
+D0062,226700,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0063,226700,Object-Oriented Programming project milestone,Demonstration project task: Object-Oriented Programming project milestone.,CS203,project,2026-12-07,pending,high
+D0064,226700,Object-Oriented Programming quiz,Demonstration exam task: Object-Oriented Programming quiz.,CS203,exam,2026-12-10,pending,high
+D0065,226700,Spring 2027 course registration,Demonstration registration task: Spring 2027 course registration.,,registration,2026-12-22,pending,high
+D0066,248767,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0067,248767,Spring 2027 course registration,Demonstration registration task: Spring 2027 course registration.,,registration,2026-12-22,pending,high
+D0068,248767,Software Engineering final exam,Demonstration exam task: Software Engineering final exam.,CS302,exam,2027-01-07,pending,high
+D0069,248767,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0070,223054,Cloud Computing problem set,Demonstration assignment task: Cloud Computing problem set.,CS406,assignment,2026-11-30,pending,high
+D0071,223054,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0072,223054,Information Security lab report,Demonstration assignment task: Information Security lab report.,CS404,assignment,2026-12-05,pending,medium
+D0073,223054,Cloud Computing project milestone,Demonstration project task: Cloud Computing project milestone.,CS406,project,2026-12-07,pending,high
+D0074,223054,Embedded Systems final exam,Demonstration exam task: Embedded Systems final exam.,CS414,exam,2027-01-07,pending,high
+D0075,223054,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0076,272277,Programming I homework,Demonstration assignment task: Programming I homework.,CS101,assignment,2026-11-24,completed,medium
+D0077,272277,Programming I lab report,Demonstration assignment task: Programming I lab report.,CS101,assignment,2026-12-05,pending,medium
+D0078,272277,Programming I quiz,Demonstration exam task: Programming I quiz.,CS101,exam,2026-12-10,pending,high
+D0079,272277,Introduction to Computing final exam,Demonstration exam task: Introduction to Computing final exam.,CS100,exam,2027-01-07,pending,high
+D0080,272277,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0081,284233,Software Engineering homework,Demonstration assignment task: Software Engineering homework.,CS302,assignment,2026-11-24,completed,medium
+D0082,284233,Computer Organization problem set,Demonstration assignment task: Computer Organization problem set.,CS204,assignment,2026-11-30,pending,high
+D0083,284233,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0084,284233,Computer Organization project milestone,Demonstration project task: Computer Organization project milestone.,CS204,project,2026-12-07,pending,high
+D0085,284233,Theory of Computation quiz,Demonstration exam task: Theory of Computation quiz.,CS305,exam,2026-12-10,pending,high
+D0086,243960,Digital Logic Design homework,Demonstration assignment task: Digital Logic Design homework.,CS202,assignment,2026-11-24,completed,medium
+D0087,243960,Data Structures lab report,Demonstration assignment task: Data Structures lab report.,CS201,assignment,2026-12-05,pending,medium
+D0088,243960,Statistics project milestone,Demonstration project task: Statistics project milestone.,ST201,project,2026-12-07,pending,high
+D0089,243960,Statistics final exam,Demonstration exam task: Statistics final exam.,ST201,exam,2027-01-07,pending,high
+D0090,243960,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0091,202759,Operating Systems problem set,Demonstration assignment task: Operating Systems problem set.,CS303,assignment,2026-11-30,pending,high
+D0092,202759,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0093,202759,Operating Systems lab report,Demonstration assignment task: Operating Systems lab report.,CS303,assignment,2026-12-05,pending,medium
+D0094,202759,Mobile Application Development project milestone,Demonstration project task: Mobile Application Development project milestone.,CS407,project,2026-12-07,pending,high
+D0095,202759,Mobile Application Development quiz,Demonstration exam task: Mobile Application Development quiz.,CS407,exam,2026-12-10,pending,high
+D0096,202759,Spring 2027 course registration,Demonstration registration task: Spring 2027 course registration.,,registration,2026-12-22,pending,high
+D0097,202759,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0098,248718,Digital Logic Design homework,Demonstration assignment task: Digital Logic Design homework.,CS202,assignment,2026-11-24,completed,medium
+D0099,248718,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0100,248718,Digital Logic Design lab report,Demonstration assignment task: Digital Logic Design lab report.,CS202,assignment,2026-12-05,pending,medium
+D0101,248718,Introduction to Economics quiz,Demonstration exam task: Introduction to Economics quiz.,HU202,exam,2026-12-10,pending,high
+D0102,248718,Confirm contact details,Demonstration administrative task: Confirm contact details.,,administrative,2027-01-18,pending,low
+D0103,282260,Numerical Methods homework,Demonstration assignment task: Numerical Methods homework.,MA301,assignment,2026-11-24,completed,medium
+D0104,282260,Numerical Methods problem set,Demonstration assignment task: Numerical Methods problem set.,MA301,assignment,2026-11-30,pending,high
+D0105,282260,Submit student card renewal form,Demonstration administrative task: Submit student card renewal form.,,administrative,2026-12-04,pending,medium
+D0106,282260,Web Development lab report,Demonstration assignment task: Web Development lab report.,CS306,assignment,2026-12-05,pending,medium
+D0107,282260,Web Development project milestone,Demonstration project task: Web Development project milestone.,CS306,project,2026-12-07,pending,high
+D0108,282260,Human-Computer Interaction quiz,Demonstration exam task: Human-Computer Interaction quiz.,CS307,exam,2026-12-10,pending,high
+D0109,282260,Spring 2027 course registration,Demonstration registration task: Spring 2027 course registration.,,registration,2026-12-22,pending,high
