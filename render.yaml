@@ -1,0 +1,24 @@
+# Free web service on render.com. The password is typed in the Render dashboard, never stored here.
+services:
+  - type: web
+    name: university-student-assistant
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-hosting.txt && python scripts/setup_offline.py
+    startCommand: gunicorn wsgi:app --workers 1 --threads 4 --timeout 120 --bind 0.0.0.0:$PORT
+    healthCheckPath: /login
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.4
+      - key: NLTK_DATA
+        value: /opt/render/project/src/nltk_data
+      - key: SECRET_KEY
+        generateValue: true
+      - key: SECURE_COOKIES
+        value: "1"
+      - key: APP_TODAY
+        value: "2026-12-04"
+      - key: CLIENT_IP_HEADER
+        value: CF-Connecting-IP
+      - key: DEMO_PASSWORD
+        sync: false

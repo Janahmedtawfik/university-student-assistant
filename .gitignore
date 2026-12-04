@@ -4,4 +4,5 @@ __pycache__/
 instance/
 collection/filled/
 .venv/
+nltk_data/
 .pytest_cache/

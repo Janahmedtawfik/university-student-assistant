@@ -84,6 +84,17 @@ python scripts/evaluate_nlp.py
 
 The paraphrases used so far were written by AI, and the department has not confirmed the FAQs.
 
+## Put it online (free)
+
+`render.yaml` describes a free web service on [Render](https://render.com):
+open https://dashboard.render.com/blueprint/new?repo=https://github.com/Janahmedtawfik/university-student-assistant,
+sign in with GitHub, type a `DEMO_PASSWORD` of at least 10 characters and apply. All demonstration
+accounts use that password.
+
+Free-service limits: the site sleeps after 15 minutes without visitors and takes about a minute to
+wake; completed tasks and changed passwords are lost whenever it sleeps or restarts. Use it only
+with the synthetic data. The online site needs the internet; `start.bat` is the offline way.
+
 ## Architecture
 
 ```

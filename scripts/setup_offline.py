@@ -5,6 +5,7 @@
 """
 import argparse
 import importlib.util
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -45,7 +46,8 @@ def install():
     import nltk
     for name in NLTK_DATA:
         if not has_corpus(name):
-            nltk.download(name)
+            # NLTK_DATA lets an online host keep the data inside the project folder.
+            nltk.download(name, download_dir=os.getenv("NLTK_DATA"))
 
 
 def main():

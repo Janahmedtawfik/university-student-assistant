@@ -1,0 +1,13 @@
+# Exact versions for the online host, the same ones the tests pass with.
+Flask==3.0.2
+bcrypt==4.2.1
+plotly==6.0.0
+python-dotenv==1.0.1
+numpy==2.1.3
+pandas==2.2.2
+scipy==1.15.1
+scikit-learn==1.6.1
+nltk==3.9.1
+matplotlib==3.9.4
+pytest==9.0.3
+gunicorn==23.0.0
