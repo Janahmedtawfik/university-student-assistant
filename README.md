@@ -86,6 +86,34 @@ The paraphrases used so far were written by AI, and the department has not confi
 
 ## Put it online
 
+### PythonAnywhere (free)
+
+[PythonAnywhere's Beginner plan](https://www.pythonanywhere.com/pricing/) costs nothing. It gives
+one web app at `your-username.pythonanywhere.com`, and the app has to be extended by hand every
+month on the Web tab. The application uses the packages already installed there, so nothing large
+has to fit in the 512 MB of storage.
+
+1. Create a Beginner account. The username becomes part of the address.
+2. Open a Bash console and run:
+
+       git clone https://github.com/Janahmedtawfik/university-student-assistant.git
+
+3. On the Web tab, add a new web app: **Manual configuration**, **Python 3.13**. Leave the
+   virtualenv empty.
+4. Back in the console, run this and choose the demonstration password when asked:
+
+       cd university-student-assistant
+       python3.13 scripts/setup_pythonanywhere.py
+
+5. On the Web tab, turn on **Force HTTPS** and press **Reload**.
+
+The script stores only the bcrypt hash of the password. Choose one that cannot be guessed:
+registration numbers are listed in this file. To update the site later, run `git pull` in the
+folder and press Reload. These steps follow PythonAnywhere's help pages; they have not yet been
+run on a real account.
+
+### Render
+
 `render.yaml`, `wsgi.py` and `requirements-hosting.txt` prepare the application for
 [Render](https://render.com). It has a free plan, but when this was tried on 5 December 2026
 Render asked for a payment card (verified with a temporary $1 authorisation) before creating the
