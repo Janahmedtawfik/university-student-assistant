@@ -84,16 +84,17 @@ python scripts/evaluate_nlp.py
 
 The paraphrases used so far were written by AI, and the department has not confirmed the FAQs.
 
-## Put it online (free)
+## Put it online
 
-`render.yaml` describes a free web service on [Render](https://render.com):
-open https://dashboard.render.com/blueprint/new?repo=https://github.com/Janahmedtawfik/university-student-assistant,
-sign in with GitHub, type a `DEMO_PASSWORD` of at least 10 characters and apply. All demonstration
-accounts use that password.
+`render.yaml`, `wsgi.py` and `requirements-hosting.txt` prepare the application for
+[Render](https://render.com). It has a free plan, but when this was tried on 5 December 2026
+Render asked for a payment card (verified with a temporary $1 authorisation) before creating the
+service, so it has not been deployed or tested there.
 
-Free-service limits: the site sleeps after 15 minutes without visitors and takes about a minute to
-wake; completed tasks and changed passwords are lost whenever it sleeps or restarts. Use it only
-with the synthetic data. The online site needs the internet; `start.bat` is the offline way.
+The host must set `DEMO_PASSWORD` (10 to 72 characters; every demonstration account uses it) and
+`SECURE_COOKIES=1`. Choose a password that cannot be guessed: registration numbers are listed in
+this file. On a free host that does not keep files, completed tasks and changed passwords are lost
+at each restart. Use only the synthetic data online. `start.bat` remains the offline way.
 
 ## Architecture
 
